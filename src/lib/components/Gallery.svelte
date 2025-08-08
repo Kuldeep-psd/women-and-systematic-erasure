@@ -309,8 +309,8 @@ const pioneers = [
  border-radius: 8px;
  position: sticky;
  top: 0;
- z-index: 10; /* Fallback translucent background */
- backdrop-filter: blur(10px); /* Apply the blur effect */
+ z-index: 10;
+ backdrop-filter: blur(10px);
 }
     .filter-control {
         display: flex;

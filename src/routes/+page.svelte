@@ -289,7 +289,12 @@
 </main>
 
 <style>
-
+    .new {
+ z-index: 10;
+ backdrop-filter: blur(10px);
+ padding: 5rem;
+ text-align: center;
+    }
     .highlight {
         font-weight: 700;
     }

@@ -167,7 +167,7 @@
 
 <main bind:this={main}>
   <section class="placeholder-section">
-    <h1>Scroll Down to Begin</h1>
+    <!-- <h1>Scroll Down to Begin</h1> -->
   </section>
 
   <div class="scrolly-container" bind:this={scrollyContainer}>
@@ -201,9 +201,9 @@
 <style>
   :root {
     --grid-line: rgba(52, 144, 220, 0.15);
-    --blueprint-stroke: #64ffda;
+    --blueprint-stroke: #b56576;
     --blueprint-text: "black";
-    --blueprint-highlight: pink;
+    --blueprint-highlight: #b56576;
   }
 
   main {
@@ -241,22 +241,6 @@
       linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
     background-size: 40px 40px;
     z-index: 0;
-  }
-  
-  .main-title {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    z-index: 15;
-    color: var(--blueprint-text);
-  }
-
-  .main-title h2 {
-    font-size: clamp(2rem, 5vw, 4rem);
-    color: var(--blueprint-highlight);
-    margin-bottom: 0.5rem;
   }
 
   .horizontal-scroller {
@@ -317,14 +301,14 @@
 
   .annotation {
     position: absolute;
-    background-color: rgba(10, 25, 47, 0.8);
+    background-color: white;
     border: 1px solid var(--grid-line);
     padding: 1rem;
     border-radius: 4px;
     max-width: 250px;
     font-size: 0.9rem;
     line-height: 1.5;
-    will-change: opacity, transform; /* Performance optimization */
+    will-change: opacity, transform;
     backdrop-filter: blur(4px);
   }
 
