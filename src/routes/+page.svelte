@@ -86,7 +86,7 @@
             .to(".quote-author", { opacity: 1, y: 0, duration: 1 }, "-=0.5")
             .to(".relook-text", { opacity: 1, y: 0, duration: 1 }, "+=0.5");
 
-        const TimelineChart = gsap.timelineC({
+        const TimelineChart = gsap.timeline({
             scrollTrigger: {
                 pin: true,
             },
@@ -217,7 +217,6 @@
     </section>
 
     <section>
-
             <ScrollyChart />
     </section>
 
@@ -235,7 +234,7 @@
         </blockquote>
     </section>
 
-    <section>
+    <!-- <section>
         <blockquote class="quote reveal">
             But it’s not just individuals of course, entire industries have been <br
             />co-opted when it suited the men and were considered lucrative.
@@ -246,7 +245,7 @@
         <div class="scroll-viz-section">
             <h2>Co-opted Industries</h2>
         </div>
-    </section>
+    </section> -->
 
     <section>
         <div class="scroll-viz-section">
@@ -263,7 +262,7 @@
         <BlueprintScroll />
     </section>
 
-    <section>
+    <!-- <section>
         <div class="scroll-viz-section">
             <h2>The Price of this Default</h2>
         </div>
@@ -271,7 +270,7 @@
 
     <section>
         <Awards />
-    </section>
+    </section> -->
 
     <section>
         <div class="scroll-viz-section">

@@ -135,10 +135,6 @@
 
   <div class="scrolly-container" bind:this={scrollyContainer}>
     <div class="grid-background"></div>
-    <div class="main-title">
-        <h2>Designed for Men</h2>
-        <p>A look at everyday objects through the lens of gender data gaps.</p>
-    </div>
     <div class="horizontal-scroller" bind:this={horizontalScroller}>
       {#each exhibits as exhibit, i}
         <section class="exhibit-panel" id="exhibit-panel-{exhibit.id}">
@@ -163,7 +159,6 @@
 
   <!-- This is a placeholder for content after your scrolly section -->
   <section class="placeholder-section">
-    <h1>End of Scrolly Section</h1>
   </section>
 </main>
 
@@ -196,6 +191,7 @@
     height: 100vh;
     width: 100%;
     overflow: hidden;
+    z-index: -1;
   }
 
   .grid-background {

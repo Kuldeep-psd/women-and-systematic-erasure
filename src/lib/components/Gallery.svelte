@@ -92,12 +92,6 @@
         padding: 0 2rem;
         text-align: center;
     }
-    .title {
-        font-size: 3rem;
-        font-weight: 500;
-        margin-bottom: 2rem;
-        font-family: "Cormorant Garamond", serif;
-    }
     .gallery {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));

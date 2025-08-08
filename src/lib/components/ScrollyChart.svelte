@@ -55,37 +55,36 @@
 
 <div class="scrolly-container" bind:this={container}>
 	<div class="chart-pane">
-			<div id="observablehq-c2-cdd63748"></div>
-
-			<link
-				rel="stylesheet"
-				href="https://cdn.jsdelivr.net/npm/@observablehq/inspector@5/dist/inspector.css"
-			/>
-			<script type="module">
-				import {
-					Runtime,
-					Inspector,
-				} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/dist/runtime.js";
-				import define from "https://api.observablehq.com/d/db4326f9ccfbff31.js?v=4";
-				new Runtime().module(define, (name) => {
-					if (name === "c2")
-						return new Inspector(
-							document.querySelector("#observablehq-c2-cdd63748"),
-						);
-				});
-			</script>
-			<div class="annotations-overlay">
-				{#each annotations as annotation, i}
-					<div
-						class="annotation"
-						class:visible={activeAnnotation === i}
-						style="top: {annotation.top}; left: {annotation.left};"
-					>
-						{annotation.text}
-					</div>
-				{/each}
-			</div>
+		<div id="observablehq-c2-acec9ea6"></div>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/@observablehq/inspector@5/dist/inspector.css"
+		/>
+		<script type="module">
+			import {
+				Runtime,
+				Inspector,
+			} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/dist/runtime.js";
+			import define from "https://api.observablehq.com/d/db4326f9ccfbff31@173.js?v=4";
+			new Runtime().module(define, (name) => {
+				if (name === "c2")
+					return new Inspector(
+						document.querySelector("#observablehq-c2-acec9ea6"),
+					);
+			});
+		</script>
+		<div class="annotations-overlay">
+			{#each annotations as annotation, i}
+				<div
+					class="annotation"
+					class:visible={activeAnnotation === i}
+					style="top: {annotation.top}; left: {annotation.left};"
+				>
+					{annotation.text}
+				</div>
+			{/each}
 		</div>
+	</div>
 
 	<div class="text-pane">
 		{#each passages as text, i}
@@ -139,7 +138,6 @@
 			transform 0.4s ease-in-out;
 		opacity: 0;
 		transform: translate(-50%, -40%);
-		
 	}
 
 	.annotation.visible {
