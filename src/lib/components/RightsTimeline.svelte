@@ -1,18 +1,14 @@
 <script>
 	import { fade } from 'svelte/transition';
 
-	// --- DATA FOR THE CHART ---
-	// Each object represents a different right the user can cycle through.
-	// The 'data' property holds the year the right was granted for each country.
-	// 'null' means it hasn't happened or data is not applicable.
 	const rightsData = [
 		{
 			title: 'Legal Personhood (End of Coverture)',
 			data: {
-				'United Kingdom': 1882,
-				France: 1938,
-				USA: 1900,
-				Germany: 1900,
+				'United Kingdom': 1973,
+				France: 1970,
+				USA: 1970,
+				Germany: 1977,
 				Switzerland: 1988
 			}
 		},
@@ -32,8 +28,8 @@
 				'United Kingdom': 1975,
 				France: 1965,
 				USA: 1974,
-				Germany: 1958,
-				Switzerland: 1965
+				Germany: 1962,
+				Switzerland: 1988
 			}
 		},
 		{
@@ -73,7 +69,7 @@
 				France: 1861,
 				USA: 1870,
 				Germany: 1900,
-				Switzerland: 1864
+				Switzerland: 1867
 			}
 		}
 	];
@@ -86,15 +82,13 @@
 		{ name: 'Switzerland', flag: '🇨🇭' }
 	];
 
-	// --- STATE MANAGEMENT ---
+
 	let currentIndex = 0;
 
-	// Reactive declaration: these variables will automatically update whenever 'currentIndex' changes.
 	$: currentRight = rightsData[currentIndex];
 	$: currentTitle = currentRight.title;
 	$: currentData = currentRight.data;
 
-	// --- NAVIGATION FUNCTIONS ---
 	function nextRight() {
 		currentIndex = (currentIndex + 1) % rightsData.length;
 	}
@@ -103,9 +97,6 @@
 		currentIndex = (currentIndex - 1 + rightsData.length) % rightsData.length;
 	}
 
-	// --- HELPER FUNCTION ---
-	// Calculates the horizontal position of a marker based on its year.
-	// The timeline spans from 1600 to 2000 (a 400-year range).
 	function getPosition(year) {
 		if (year === null || year < 1600) return -1;
 		const timelineStart = 1600;
@@ -168,17 +159,17 @@
 
 <style>
 	.chart-container {
-		max-width: auto;
+		width: 100%;
+		height: 600px;
 		margin: 4rem auto;
 		padding: 2rem;
 		background-color: #ffffff;
 		border: 1px solid #e0e0e0;
-		border-radius: 8px;
+		border-radius: 30px;
 	}
 
-	/* --- HEADER --- */
 	.timeline-header {
-		padding-left: 180px; /* Offset to align with chart grid */
+		padding-left: 180px; 
 		position: relative;
 		margin-bottom: 1rem;
 	}

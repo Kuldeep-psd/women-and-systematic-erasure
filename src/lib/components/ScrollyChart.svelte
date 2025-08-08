@@ -1,6 +1,6 @@
 <script>
 	import { onMount } from "svelte";
-	import { browser } from "$app/environment"; // Import SvelteKit's browser check
+	import { browser } from "$app/environment";
 	import gsap from "gsap";
 	import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 
@@ -55,7 +55,6 @@
 
 <div class="scrolly-container" bind:this={container}>
 	<div class="chart-pane">
-		<div class="chart-placeholder">
 			<div id="observablehq-c2-cdd63748"></div>
 
 			<link
@@ -87,7 +86,6 @@
 				{/each}
 			</div>
 		</div>
-	</div>
 
 	<div class="text-pane">
 		{#each passages as text, i}
@@ -104,21 +102,17 @@
 		align-items: flex-start;
 		gap: 3rem;
 		padding: 5rem 2rem;
-		max-width: 1200px;
 		margin: 0 auto;
+		width: 100%;
 	}
 
 	.chart-pane {
 		flex: 1;
 		position: sticky;
 		top: 20vh;
-		height: 60vh;
-	}
-
-	.chart-placeholder {
-		background-color: #e9e9e9;
+		width: 100%;
 		border-radius: 8px;
-		position: relative;
+		background-color: #e9e9e9;
 	}
 
 	.annotations-overlay {
@@ -128,6 +122,7 @@
 		width: 100%;
 		height: 100%;
 		pointer-events: none;
+		z-index: 10;
 	}
 
 	.annotation {
@@ -144,6 +139,7 @@
 			transform 0.4s ease-in-out;
 		opacity: 0;
 		transform: translate(-50%, -40%);
+		
 	}
 
 	.annotation.visible {

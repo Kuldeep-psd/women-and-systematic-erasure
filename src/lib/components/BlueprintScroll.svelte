@@ -179,6 +179,7 @@
     background-color: var(--blueprint-bg);
     color: var(--blueprint-text);
     font-family: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', monospace;
+    width: 100%;
   }
 
   .placeholder-section {
@@ -194,7 +195,7 @@
     position: relative;
     height: 100vh;
     width: 100%;
-    overflow: hidden; /* This is crucial for pinning */
+    overflow: hidden;
   }
 
   .grid-background {

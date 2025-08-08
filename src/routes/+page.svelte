@@ -8,6 +8,7 @@
     import BlueprintScroll from "$lib/components/BlueprintScroll.svelte";
     import Awards from "$lib/components/Awards.svelte";
     import Gallery from "$lib/components/Gallery.svelte";
+    import FloatingBubbles from "$lib/components/FloatingBubbles.svelte";
 
     onMount(() => {
         gsap.registerPlugin(ScrollTrigger);
@@ -85,6 +86,12 @@
             .to(".quote-author", { opacity: 1, y: 0, duration: 1 }, "-=0.5")
             .to(".relook-text", { opacity: 1, y: 0, duration: 1 }, "+=0.5");
 
+        const TimelineChart = gsap.timelineC({
+            scrollTrigger: {
+                pin: true,
+            },
+        });
+
         return () => {
             ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
             lenis.destroy();
@@ -92,38 +99,38 @@
     });
 </script>
 
-<main class="first">
+<main>
     <section class="pudding-section">
-        <div class="pudding-content">
-            <div class="title-wrapper">
-                <h1 class="pudding-title">Women and Systematic Erasure</h1>
-            </div>
-            <div class="disclosure-wrapper">
-                <h3 class="disclosure-heading">Disclosure</h3>
-                <p class="disclosure">
-                    I am a cisgender man. I do not speak for women or
-                    marginalized genders.
-                </p>
-                <br />
-                <p class="disclosure">
-                    I am a designer and human who witnessed centuries of
-                    patterns in the data—patterns of denial, theft, exclusion.
-                    This project is an attempt to document those patterns with
-                    care.
-                </p>
-                <br />
-                <p class="disclosure">
-                    I have tried to decenter myself entirely from the story, and
-                    if I have failed in any way and anything feels inaccurate,
-                    insensitive, or incomplete—I invite your feedback.
-                </p>
-                <br />
-                <p class="disclosure">
-                    When I refer to 'men' or 'women', I refer to societally
-                    categorized roles based on the gender binary, which itself
-                    is a flawed construct.
-                </p>
-            </div>
+        <div class="title-wrapper">
+            <FloatingBubbles />
+            <h1 class="pudding-title">
+                Women and <br /> Systematic Erasure
+            </h1>
+        </div>
+        <div class="disclosure-wrapper">
+            <h3 class="disclosure-heading">Disclosure</h3>
+            <p class="disclosure">
+                I am a cisgender man. I do not speak for women or marginalized
+                genders.
+            </p>
+            <br />
+            <p class="disclosure">
+                I am a designer and human who witnessed centuries of patterns in
+                the data—patterns of denial, theft, exclusion. This project is
+                an attempt to document those patterns with care.
+            </p>
+            <br />
+            <p class="disclosure">
+                I have tried to decenter myself entirely from the story, and if
+                I have failed in any way and anything feels inaccurate,
+                insensitive, or incomplete—I invite your feedback.
+            </p>
+            <br />
+            <p class="disclosure">
+                When I refer to 'men' or 'women', I refer to societally
+                categorized roles based on the gender binary, which itself is a
+                flawed construct.
+            </p>
         </div>
     </section>
 
@@ -143,7 +150,7 @@
                 </div>
                 <div class="timeline-point-group point-2">
                     <p class="timeline-label">
-                        Scientific Revolution<br />& Enlightenment
+                        Scientific Revolution & Enlightenment
                     </p>
                     <div class="timeline-point"></div>
                 </div>
@@ -157,11 +164,11 @@
                 </div>
             </div>
 
-            <p class="timeline-caption reveal-text">
+            <p class="intro-subtitle reveal-text">
                 is taught globally as the canonical story of modern human
                 civilization.
             </p>
-            <p class="footnote reveal">
+            <p class="timeline-caption reveal-text">
                 — Based on definitions from Wikipedia’s History of Western
                 civilization, Timelines of Modern History, and Britannica’s
                 History of Science
@@ -170,13 +177,14 @@
     </section>
 
     <section>
-        <p>But, is it really?</p>
+        <blockquote class="quote reveal">But, is it really?</blockquote>
     </section>
 
     <section>
         <blockquote class="quote reveal">
-            “Representation of the world, like the world itself, is the work of
-            men; they describe it from their own point of view, which they
+            “Representation of the world, like the world itself, is the work of<br
+            />
+            men; they describe it from their own point of view, which they<br />
             confuse with absolute truth.”
             <footer class="quote-author reveal">
                 — Simone de Beauvoir, The Second Sex
@@ -185,16 +193,15 @@
     </section>
 
     <section>
-        <p class="relook-text reveal">
-            Let's take a relook at this timeline and see where Women, the other
+        <blockquote class="quote reveal">
+            Let's take a relook at this timeline and see where Women, the other<br
+            />
             half of the population were during this time...
-        </p>
+        </blockquote>
     </section>
 
-    <section class="timeline">
-        <div class="scroll-viz-section">
-            <RightsTimeline />
-        </div>
+    <section>
+        <RightsTimeline />
     </section>
 
     <section>
@@ -210,31 +217,35 @@
     </section>
 
     <section>
-        <div class="scroll-viz-section">
+
             <ScrollyChart />
+    </section>
+
+    <section>
+        <blockquote class="quote reveal">
+            Women were always there.<br />
+            They were just written out of the story.
+        </blockquote>
+    </section>
+
+    <section>
+        <blockquote class="quote reveal">
+            Erasure is not a bug;<br />
+            it's a feature of a system that defaults to male authority and genius.
+        </blockquote>
+    </section>
+
+    <section>
+        <blockquote class="quote reveal">
+            But it’s not just individuals of course, entire industries have been <br
+            />co-opted when it suited the men and were considered lucrative.
+        </blockquote>
+    </section>
+
+    <section>
+        <div class="scroll-viz-section">
+            <h2>Co-opted Industries</h2>
         </div>
-    </section>
-
-    <section>
-        <p>Women were always there. They were just written out of the story.</p>
-    </section>
-
-    <section>
-        <p>
-            Erasure is not a bug; it's a feature of a system that defaults to
-            male authority and genius.
-        </p>
-    </section>
-
-    <section>
-        <p>
-            But it’s not just individuals of course, entire industries have been
-            co-opted when it suited the men and were considered lucrative.
-        </p>
-    </section>
-    <!-- 
-    <section>
-        <h2>Co-opted Industries</h2>
     </section>
 
     <section>
@@ -249,9 +260,7 @@
     </section>
 
     <section>
-        <div class="scroll-viz-section">
-            <BlueprintScroll />
-        </div>
+        <BlueprintScroll />
     </section>
 
     <section>
@@ -261,10 +270,8 @@
     </section>
 
     <section>
-        <div class="scroll-viz-section">
-            <Awards />
-        </div>
-    </section> -->
+        <Awards />
+    </section>
 
     <section>
         <div class="scroll-viz-section">
@@ -274,11 +281,10 @@
     </section>
 
     <section class="final-section">
-                <blockquote class="quote reveal">
-            “I measure the progress of a community by the degree of progress which women have achieved.”
-            <footer class="quote-author reveal">
-                ― Bhim Rao Ambedkar
-            </footer>
+        <blockquote class="quote reveal">
+            “I measure the progress of a community by the degree<br /> of
+            progress which women have achieved.”
+            <footer class="quote-author reveal">― Bhim Rao Ambedkar</footer>
         </blockquote>
     </section>
 </main>
@@ -289,7 +295,7 @@
     }
     :global(body) {
         margin: 0;
-        background-color: #fff9c4;
+        background: linear-gradient(to bottom, #ffb7ce, #fff9c4);
     }
 
     section {
@@ -303,7 +309,7 @@
     }
     .pudding-section {
         height: auto;
-        background: linear-gradient(to bottom, #e3f2fd, #fff9c4);
+        background: linear-gradient(to bottom, #e3f2fd, #ffb7ce);
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -312,12 +318,13 @@
     }
 
     .title-wrapper {
-        margin: 0 auto;
-        max-width: 70%;
+        width: 100%;
         min-height: 100vh;
         justify-content: center;
         display: flex;
         align-items: center;
+        overflow: hidden;
+        position: relative;
     }
 
     .pudding-title {
@@ -325,6 +332,14 @@
         font-size: clamp(4rem, 12vw, 8rem);
         line-height: 1.2;
         margin: 0;
+    }
+
+    .intro-subtitle {
+        font-family: "Bookmania", sans-serif;
+        font-size: clamp(1.2rem, 2vw, 1.6rem);
+        margin-top: 2rem;
+        opacity: 0;
+        transform: translateY(20px);
     }
 
     .disclosure-wrapper {
@@ -356,7 +371,7 @@
     }
 
     .scroll-section {
-        background-color: #fff9c4;
+        background-color: #ffb7ce;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -381,8 +396,6 @@
         justify-content: space-between;
         align-items: center;
         width: 100%;
-        height: 150px;
-        margin: 4rem 0;
     }
 
     .timeline-line {
@@ -391,7 +404,7 @@
         background-color: #333;
         top: 50%;
         left: 0;
-        transform: translateY(25px);
+        transform: translateY(35px);
         width: 0%;
     }
 
@@ -405,7 +418,6 @@
     .timeline-label {
         font-family: "bookmania", serif;
         font-size: clamp(0.8rem, 2vw, 1rem);
-        font-weight: bold;
         opacity: 0;
         transform: translateY(10px);
     }
@@ -423,31 +435,20 @@
     .timeline-caption {
         margin-top: 2rem;
         font-style: italic;
-    }
-
-    .footnote {
         font-size: 0.8rem;
         color: #666;
         margin-top: 1rem;
         font-style: italic;
     }
 
-    .question {
-        font-family: "lores-22-serif", sans-serif;
-        font-size: clamp(1.8rem, 4vw, 2.5rem);
-        margin: 4rem 0;
-        color: #b56576;
-    }
-
     blockquote.quote {
         font-family: "bookmania", serif;
         font-style: italic;
-        font-size: clamp(1.2rem, 3vw, 1.5rem);
+        font-size: clamp(1.5rem, 4vw, 2rem);
         line-height: 1.6;
-        border-left: 3px solid #b56576;
         padding-left: 1.5rem;
         margin: 2rem 0;
-        text-align: left;
+        text-align: center;
     }
 
     .quote-author {
@@ -457,14 +458,8 @@
         font-size: 1rem;
     }
 
-    .relook-text {
-        margin-top: 3rem;
-        font-weight: bold;
-        font-size: clamp(1.1rem, 2.5vw, 1.3rem);
-    }
-
     .final-section {
-        background: linear-gradient(to bottom, #fff9c4, #eceff1);
+        background: linear-gradient(to bottom, #fff9c4, #ffb7ce);
     }
 
     h2 {
