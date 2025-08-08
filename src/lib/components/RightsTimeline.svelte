@@ -1,6 +1,4 @@
 <script>
-    // --- Data ---
-    // The dataset provided by the user, detailing milestones in women's rights across several countries.
     const rightsData = [
         {
             title: 'Legal Personhood (End of Coverture)',
@@ -23,7 +21,7 @@
             data: { 'United Kingdom': 1970, France: 1972, USA: 1963, Germany: 1980, Switzerland: 1981 }
         },
         {
-            title: 'Women Head of State/Government',
+            title: 'First Women Head of State/Government',
             data: { 'United Kingdom': 1979, France: 1991, USA: null, Germany: 2005, Switzerland: 1999 }
         },
         {
@@ -32,16 +30,11 @@
         }
     ];
 
-    // --- State ---
-    // The index of the currently displayed right in the `rightsData` array.
     let currentIndex = 0;
 
-    // --- Reactive Computations ---
-    // Automatically updates `currentRight` whenever `currentIndex` changes.
     $: currentRight = rightsData[currentIndex];
     $: countries = Object.keys(rightsData[0].data);
 
-    // --- Constants for Timeline ---
     const minYear = 1600;
     const maxYear = 2000;
     const totalYears = maxYear - minYear;
@@ -66,21 +59,15 @@
      * @returns {number} The left offset percentage.
      */
     function yearToPosition(year) {
-        if (year === null || year < minYear) return -100; // Hide if no data or before timeline start
-        if (year > maxYear) year = maxYear; // Cap at the max year
+        if (year === null || year < minYear) return -100;
+        if (year > maxYear) year = maxYear;
         return ((year - minYear) / totalYears) * 100;
     }
 
-    /**
-     * Navigates to the next right in the dataset.
-     */
     function nextRight() {
         currentIndex = (currentIndex + 1) % rightsData.length;
     }
 
-    /**
-     * Navigates to the previous right in the dataset.
-     */
     function prevRight() {
         currentIndex = (currentIndex - 1 + rightsData.length) % rightsData.length;
     }
@@ -88,7 +75,6 @@
 
 <div class="timeline-container">
     <header class="timeline-header">
-        <!-- Renders the main timeline with historical periods -->
         <div class="timeline-axis">
             {#each timelineMarkers as marker}
                 <div class="marker-group" style="left: {yearToPosition(marker.year)}%;">
@@ -100,7 +86,6 @@
     </header>
 
     <main class="chart-grid">
-        <!-- Renders the grid of countries and their corresponding data points -->
         {#each countries as country, i}
             <div class="country-row">
                 <div class="country-label">
@@ -110,10 +95,13 @@
                 <div class="data-track">
                     {#if currentRight.data[country] !== null}
                         <div 
-                            class="data-point" 
+                            class="data-point-group" 
                             style="left: {yearToPosition(currentRight.data[country])}%;"
                             title="{country}: {currentRight.data[country]}"
-                        ></div>
+                        >
+                            <div class="data-point"></div>
+                            <span class="data-year">{currentRight.data[country]}</span>
+                        </div>
                     {/if}
                 </div>
             </div>
@@ -121,14 +109,12 @@
     </main>
 
     <footer class="timeline-footer">
-        <!-- Renders the x-axis labels (years) -->
         <div class="year-labels">
             {#each [1600, 1700, 1800, 1900, 2000] as year}
                 <span style="left: {yearToPosition(year)}%;">{year}</span>
             {/each}
         </div>
 
-        <!-- Renders the navigation controls and the title of the current right -->
         <div class="navigation">
             <button on:click={prevRight} aria-label="Previous right">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
@@ -142,7 +128,6 @@
 </div>
 
 <style>
-    /* General Styling */
     :root {
         --bg-color: #fdfdfd;
         --text-color: #333;
@@ -156,7 +141,7 @@
         font-family: var(--font-family);
         background-color: var(--bg-color);
         color: var(--text-color);
-        max-width: 900px;
+        width: 900px;
         margin: 2rem auto;
         padding: 2rem;
         border: 1px solid var(--border-color);
@@ -164,7 +149,6 @@
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     }
 
-    /* Header and Timeline Axis */
     .timeline-header {
         padding: 0 2rem;
         margin-bottom: 1rem;
@@ -179,7 +163,7 @@
 
     .marker-group {
         position: absolute;
-        bottom: -8px; /* Aligns point with the axis */
+        bottom: -8px;
         transform: translateX(-50%);
         text-align: center;
     }
@@ -201,7 +185,6 @@
         border-radius: 50%;
     }
 
-    /* Main Chart Grid */
     .chart-grid {
         display: flex;
         flex-direction: column;
@@ -239,24 +222,42 @@
         height: 100%;
     }
 
-    .data-point {
+    /* --- MODIFIED STYLES --- */
+
+    /* NEW: Container for the dot and its year label. */
+    .data-point-group {
         position: absolute;
         top: 50%;
+        transform: translateY(-50%);
+        transition: left 0.4s ease-in-out;
+        display: flex;
+        align-items: center;
+        gap: 8px; /* Space between dot and year */
+        cursor: pointer;
+    }
+
+    /* ADJUSTED: The dot itself no longer needs positioning styles. */
+    .data-point {
         width: var(--point-size);
         height: var(--point-size);
         background-color: var(--point-color);
         border-radius: 50%;
-        transform: translate(-50%, -50%);
-        transition: left 0.4s ease-in-out;
-        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     
-    .data-point:hover {
-        transform: translate(-50%, -50%) scale(1.2);
+    /* ADJUSTED: The hover effect is now on the group to scale the point. */
+    .data-point-group:hover .data-point {
+        transform: scale(1.2);
         box-shadow: 0 0 10px rgba(229, 109, 124, 0.7);
     }
+    .data-year {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #444;
+        font-family: "Bookmania", serif;
+        white-space: nowrap;
+    }
 
-    /* Footer and Labels */
     .timeline-footer {
         margin-top: 1rem;
         padding: 0 2rem;
@@ -275,7 +276,6 @@
         transform: translateX(-50%);
     }
 
-    /* Navigation */
     .navigation {
         display: flex;
         justify-content: space-between;
