@@ -248,7 +248,7 @@
     </section> -->
 
     <section>
-        <div class="scroll-viz-section">
+        <div class="new">
             <h2>The Blueprint: A World Designed Against You</h2>
             <p>
                 The Male Default is not just in our history books. It's in the
@@ -289,6 +289,7 @@
 </main>
 
 <style>
+
     .highlight {
         font-weight: 700;
     }

@@ -7,9 +7,6 @@
   let scrollyContainer;
   let horizontalScroller;
 
-  // --- SVGs as Svelte Components ---
-  // You can replace these with your actual SVG components or inline SVGs.
-
   const CrashTestDummy = `
     <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5">
       <circle cx="50" cy="20" r="10" />
@@ -49,86 +46,126 @@
   `;
 
   const exhibits = [
-    { id: 'a', title: 'Crash Test Dummy', svg: CrashTestDummy, annotations: [
-      { text: "Standard crash test dummies are based on the 50th percentile male body from the 1970s.", position: { top: '20%', left: '55%' } },
-      { text: "This means they don't accurately represent female bodies, leading to higher injury rates for women in car crashes.", position: { top: '50%', left: '5%' } },
-      { text: "Women are 73% more likely to be seriously injured in a frontal car crash.", position: { top: '75%', left: '50%' } },
-    ]},
-    { id: 'b', title: 'The Doctor’s Office', svg: DoctorsOffice, annotations: [
-        { text: "Medical reference models, like 'Reference Man', are based on a 20-30 year old, 70kg white male.", position: { top: '15%', left: '10%' } },
-        { text: "Dosages and symptoms are often calibrated to this male standard, potentially leading to misdiagnosis or incorrect treatment for others.", position: { top: '60%', left: '60%' } },
-    ]},
-    { id: 'c', title: 'The PPE Kit', svg: PpeKit, annotations: [
-        { text: "Personal Protective Equipment (PPE) is often designed using male anthropometric data.", position: { top: '25%', left: '60%' } },
-        { text: "Ill-fitting masks, gowns, and gloves can leave female healthcare workers dangerously exposed.", position: { top: '70%', left: '15%' } },
-    ]},
-    { id: 'd', title: 'The Smartphone', svg: Smartphone, annotations: [
-        { text: "The average smartphone size has grown, making them difficult for people with smaller hands (often women) to use one-handed.", position: { top: '20%', left: '5%' } },
-        { text: "Voice recognition software is often more accurate for male voices, as it's trained on larger datasets of male speech.", position: { top: '65%', left: '55%' } },
-    ]}
+    {
+      id: 'a',
+      title: 'Crash Test Dummy',
+      svg: CrashTestDummy,
+      annotations: [
+        {
+          text: "Standard crash test dummies are modeled on a 1970s 50th-percentile male body.",
+          position: { top: '20%', left: '55%' }
+        },
+        {
+          text: "The 'female' dummy is just a scaled-down male model — ignores female anatomy and biomechanics.",
+          position: { top: '50%', left: '5%' }
+        },
+        {
+          text: "Women are 73% more likely to be seriously injured in frontal crashes; head, neck, chest and leg injury rates are significantly higher.",
+          position: { top: '75%', left: '50%' }
+        },
+      ]
+    },
+    {
+      id: 'b',
+      title: 'The Doctor’s Office',
+      svg: DoctorsOffice,
+      annotations: [
+        {
+          text: "'Reference Man' in medical research is a 20–30 year old, 70 kg white male.",
+          position: { top: '15%', left: '10%' }
+        },
+        {
+          text: "Drug dosages often tested mostly on men — women are more likely to be overmedicated and suffer side effects.",
+          position: { top: '60%', left: '60%' }
+        },
+        {
+          text: "Heart attack symptoms in women often differ, leading to missed diagnoses — known as 'Yentl syndrome'.",
+          position: { top: '80%', left: '20%' }
+        }
+      ]
+    },
+    {
+      id: 'c',
+      title: 'The PPE Kit',
+      svg: PpeKit,
+      annotations: [
+        {
+          text: "Most PPE is designed to male body dimensions — fit issues are common for women.",
+          position: { top: '25%', left: '60%' }
+        },
+        {
+          text: "N95 masks fit ~90% of men but only ~85% of women; poor fit reduces protection.",
+          position: { top: '50%', left: '15%' }
+        },
+        {
+          text: "41% of women report PPE fits poorly, forcing unsafe modifications or use.",
+          position: { top: '70%', left: '60%' }
+        }
+      ]
+    },
+    {
+      id: 'd',
+      title: 'The Smartphone',
+      svg: Smartphone,
+      annotations: [
+        {
+          text: "Smartphone sizes have grown beyond comfortable one-handed use for smaller hands (often women).",
+          position: { top: '20%', left: '5%' }
+        },
+        {
+          text: "Voice recognition software is less accurate for female voices — trained mostly on male speech data.",
+          position: { top: '65%', left: '55%' }
+        }
+      ]
+    }
   ];
-
 
   onMount(() => {
     gsap.registerPlugin(ScrollTrigger);
-
-    // Set initial states for annotations (invisible)
     gsap.set(".annotation", { opacity: 0, y: 20 });
 
     const tl = gsap.timeline({
       scrollTrigger: {
         trigger: scrollyContainer,
         pin: true,
-        scrub: 1, // Smoothly ties animation to scroll
-        // Set a more predictable end point. 15 * vh gives plenty of scroll distance.
-        end: () => "+=" + (scrollyContainer.offsetHeight * 15) 
+        scrub: 1,
+        end: () => "+=" + (scrollyContainer.offsetHeight * 15)
       }
     });
 
-    // Animate the main title fading out
     tl.to(".main-title", { opacity: 0, duration: 0.5 });
 
     exhibits.forEach((exhibit, index) => {
-      // --- HORIZONTAL SCROLL ---
-      // Don't scroll for the first item
       if (index > 0) {
         tl.to(horizontalScroller, {
-          // *** FIX: Use percentage of a single panel (25%) not the whole scroller (100%) ***
           x: `-${25 * index}%`,
           ease: "none",
-          duration: 2 // Duration controls how much "scroll space" the transition takes
+          duration: 2
         });
       }
-
-      // --- VERTICAL ANNOTATIONS ---
       exhibit.annotations.forEach((_, annIndex) => {
         tl.to(`#exhibit-${exhibit.id}-ann-${annIndex}`, {
           opacity: 1,
           y: 0,
           ease: "power1.inOut",
-          duration: 1 // Duration controls the "vertical scroll" feel
+          duration: 1
         });
       });
-
-       // Add a pause after the last annotation before the next horizontal scroll
       if (index < exhibits.length - 1) {
-         tl.to({}, {duration: 1}); // Empty tween for a pause
+        tl.to({}, { duration: 1 });
       }
     });
 
-    // Fade out the last exhibit at the end
     tl.to(".exhibit-content, .exhibit-title-container", { opacity: 0, duration: 1 });
 
-
     return () => {
-      // Kill all ScrollTriggers on component unmount to prevent memory leaks
       ScrollTrigger.getAll().forEach(trigger => trigger.kill());
     };
   });
 </script>
 
+
 <main bind:this={main}>
-  <!-- This is a placeholder for content before your scrolly section -->
   <section class="placeholder-section">
     <h1>Scroll Down to Begin</h1>
   </section>
@@ -157,7 +194,6 @@
     </div>
   </div>
 
-  <!-- This is a placeholder for content after your scrolly section -->
   <section class="placeholder-section">
   </section>
 </main>
@@ -225,16 +261,16 @@
 
   .horizontal-scroller {
     height: 100%;
-    width: 400%; /* 100% for each of the 4 exhibits */
+    width: 400%;
     display: flex;
-    will-change: transform; /* Performance optimization */
+    will-change: transform;
     position: relative;
     z-index: 1;
   }
 
   .exhibit-panel {
     height: 100%;
-    width: 25%; /* Each panel takes up 1/4 of the horizontal scroller */
+    width: 25%;
     position: relative;
     display: flex;
     justify-content: center;

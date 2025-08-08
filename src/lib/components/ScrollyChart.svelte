@@ -7,17 +7,33 @@
 	let activeAnnotation = -1;
 
 	const passages = [
-		"The first Nobel Prizes were awarded in 1901. In the early decades, very few women were recognized. Marie Curie was a notable exception, winning her first prize in Physics in 1903 and another in Chemistry in 1911.",
-		"Throughout the mid-20th century, the number of female laureates remained low but saw a gradual increase. This period saw Gerty Cori become the first woman to win the Nobel Prize in Physiology or Medicine in 1947.",
-		"The late 20th and early 21st centuries marked a significant acceleration. More women were recognized across all fields, reflecting changing societal roles and increased female participation in high-level academia and research.",
-		"Despite recent progress, a considerable gender gap persists. Analyzing the distribution and frequency of awards to women highlights ongoing challenges and the importance of continuing to promote equality in the sciences and humanities.",
+		"<strong>Lise Meitner (1938)</strong>: Co-discovered nuclear fission with Otto Hahn, but Hahn received the 1944 Nobel Prize in Chemistry alone. Meitner was excluded despite her pivotal theoretical explanation.",
+		"<strong>Rosalind Franklin (1953)</strong>: Produced critical X-ray diffraction images of DNA that enabled Watson and Crick's discovery. The 1962 Nobel Prize in Physiology or Medicine went to Watson, Crick, and Wilkins — Franklin had died in 1958 and was never honored.",
+		"<strong>Chien-Shiung Wu (1956)</strong>: Conducted the key experiment disproving the conservation of parity in weak interactions, but the 1957 Nobel Prize in Physics went to her male collaborators Tsung-Dao Lee and Chen-Ning Yang.",
+		"<strong>Jocelyn Bell Burnell (1967)</strong>: Discovered the first radio pulsars while a PhD student. The 1974 Nobel Prize in Physics went to her supervisor Antony Hewish and Martin Ryle, leaving Bell Burnell unrecognized.",
 	];
 
 	const annotations = [
-		{ text: "Marie Curie, 1903 & 1911", top: "25%", left: "15%" },
-		{ text: "Gerty Cori, 1947", top: "45%", left: "35%" },
-		{ text: "Post-1980 Acceleration", top: "60%", left: "65%" },
-		{ text: "The Gender Gap Today", top: "75%", left: "80%" },
+		{
+			text: "<strong>Lise Meitner</strong><br>(1938 / 1944)",
+			top: "65%",
+			left: "28%",
+		},
+		{
+			text: "<strong>Rosalind Franklin</strong><br>(1953 / 1962)",
+			top: "60%",
+			left: "30%",
+		},
+		{
+			text: "<strong>Chien-Shiung Wu</strong><br>(1956 / 1957)",
+			top: "60%",
+			left: "32%",
+		},
+		{
+			text: "<strong>Jocelyn Bell Burnell</strong><br>(1967 / 1974)",
+			top: "50%",
+			left: "40%",
+		},
 	];
 
 	let container;
@@ -80,7 +96,7 @@
 					class:visible={activeAnnotation === i}
 					style="top: {annotation.top}; left: {annotation.left};"
 				>
-					{annotation.text}
+					{@html annotation.text}
 				</div>
 			{/each}
 		</div>
@@ -89,7 +105,7 @@
 	<div class="text-pane">
 		{#each passages as text, i}
 			<div class="passage" data-index={i}>
-				<p>{text}</p>
+				<p>{@html text}</p>
 			</div>
 		{/each}
 	</div>
@@ -110,8 +126,8 @@
 		position: sticky;
 		top: 20vh;
 		width: 100%;
-		border-radius: 8px;
-		background-color: #e9e9e9;
+		border-radius: 20px;
+		background-color: white;
 	}
 
 	.annotations-overlay {
@@ -128,10 +144,11 @@
 		position: absolute;
 		background: rgba(255, 255, 255, 0.95);
 		border: 1px solid #333;
-		padding: 0.5rem 1rem;
+		padding: 0.6rem 1rem;
 		border-radius: 4px;
 		box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-		font-size: 0.9rem;
+		font-size: 1rem;
+		font-weight: bold;
 		text-align: center;
 		transition:
 			opacity 0.4s ease-in-out,
@@ -158,8 +175,12 @@
 	}
 	.passage p {
 		font-family: "bookmania", serif;
-		font-size: 1.2rem;
-		line-height: 1.8;
+		font-size: 1.6rem;
+		line-height: 1.6;
 		color: #444;
+	}
+	.passage strong {
+		font-weight: bold;
+		color: #000;
 	}
 </style>
