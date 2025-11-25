@@ -1,32 +1,43 @@
 <script>
+    import { fly } from 'svelte/transition';
+
+    // Updated Data: 'w' = Women, 'm' = Men
+    // m: 1600 represents "Always / Since start of history"
     const rightsData = [
         {
-            title: 'Legal Personhood (End of Coverture)',
-            data: { 'United Kingdom': 1973, France: 1970, USA: 1970, Germany: 1977, Switzerland: 1988 }
+            title: 'Legal Personhood',
+            subtitle: 'End of Coverture',
+            data: { 'United Kingdom': { w: 1973, m: 1600 }, 'France': { w: 1970, m: 1804 }, 'USA': { w: 1970, m: 1600 }, 'Germany': { w: 1977, m: 1900 }, 'Switzerland': { w: 1988, m: 1907 } }
         },
         {
             title: 'Full Voting Rights',
-            data: { 'United Kingdom': 1928, France: 1944, USA: 1920, Germany: 1918, Switzerland: 1971 }
+            subtitle: 'Universal Suffrage',
+            data: { 'United Kingdom': { w: 1928, m: 1918 }, 'France': { w: 1944, m: 1848 }, 'USA': { w: 1920, m: 1870 }, 'Germany': { w: 1918, m: 1871 }, 'Switzerland': { w: 1971, m: 1848 } }
         },
         {
-            title: 'Financial Independence (Bank Accounts)',
-            data: { 'United Kingdom': 1975, France: 1965, USA: 1974, Germany: 1962, Switzerland: 1988 }
+            title: 'Financial Independence',
+            subtitle: 'Right to Open Bank Accounts',
+            data: { 'United Kingdom': { w: 1975, m: 1600 }, 'France': { w: 1965, m: 1600 }, 'USA': { w: 1974, m: 1600 }, 'Germany': { w: 1962, m: 1600 }, 'Switzerland': { w: 1988, m: 1600 } }
         },
         {
-            title: 'Criminalization of Marital Rape',
-            data: { 'United Kingdom': 1991, France: 1990, USA: 1993, Germany: 1997, Switzerland: 1992 }
+            title: 'Marital Rape Laws',
+            subtitle: 'Criminalization',
+            data: { 'United Kingdom': { w: 1991, m: 1600 }, 'France': { w: 1990, m: 1600 }, 'USA': { w: 1993, m: 1600 }, 'Germany': { w: 1997, m: 1600 }, 'Switzerland': { w: 1992, m: 1600 } }
         },
         {
             title: 'Equal Pay Legislation',
-            data: { 'United Kingdom': 1970, France: 1972, USA: 1963, Germany: 1980, Switzerland: 1981 }
+            subtitle: 'Workplace Equality',
+            data: { 'United Kingdom': { w: 1970, m: 1600 }, 'France': { w: 1972, m: 1600 }, 'USA': { w: 1963, m: 1600 }, 'Germany': { w: 1980, m: 1600 }, 'Switzerland': { w: 1981, m: 1600 } }
         },
         {
-            title: 'First Women Head of State/Government',
-            data: { 'United Kingdom': 1979, France: 1991, USA: null, Germany: 2005, Switzerland: 1999 }
+            title: 'First Women Head of State',
+            subtitle: 'Political Leadership',
+            data: { 'United Kingdom': { w: 1979, m: 1721 }, 'France': { w: 1991, m: 1848 }, 'USA': { w: null, m: 1789 }, 'Germany': { w: 2005, m: 1871 }, 'Switzerland': { w: 1999, m: 1848 } }
         },
         {
             title: 'University Access',
-            data: { 'United Kingdom': 1878, France: 1861, USA: 1870, Germany: 1900, Switzerland: 1867 }
+            subtitle: 'Higher Education',
+            data: { 'United Kingdom': { w: 1878, m: 1600 }, 'France': { w: 1861, m: 1600 }, 'USA': { w: 1870, m: 1636 }, 'Germany': { w: 1900, m: 1600 }, 'Switzerland': { w: 1867, m: 1600 } }
         }
     ];
 
@@ -35,33 +46,30 @@
     $: currentRight = rightsData[currentIndex];
     $: countries = Object.keys(rightsData[0].data);
 
+    // Timeline Configuration
     const minYear = 1600;
-    const maxYear = 2000;
+    const maxYear = 2010;
     const totalYears = maxYear - minYear;
+    
     const timelineMarkers = [
-        { name: 'Renaissance', year: 1600 },
-        { name: 'Enlightenment', year: 1715 },
-        { name: 'Industrial Revolution', year: 1840 },
-        { name: 'Digital Age', year: 1975 }
+        { name: '1600', year: 1600 },
+        { name: '1700', year: 1700 },
+        { name: '1800', year: 1800 },
+        { name: '1900', year: 1900 },
+        { name: '2000', year: 2000 }
     ];
-    const countryFlags = {
-        'United Kingdom': '🇬🇧',
-        'France': '🇫🇷',
-        'USA': '🇺🇸',
-        'Germany': '🇩🇪',
-        'Switzerland': '🇨🇭'
-    };
 
-    // --- Functions ---
-    /**
-     * Calculates the horizontal position (as a percentage) for a given year on the timeline.
-     * @param {number} year - The year to position.
-     * @returns {number} The left offset percentage.
-     */
+    const countryFlags = { 'United Kingdom': '🇬🇧', 'France': '🇫🇷', 'USA': '🇺🇸', 'Germany': '🇩🇪', 'Switzerland': '🇨🇭' };
+
     function yearToPosition(year) {
-        if (year === null || year < minYear) return -100;
-        if (year > maxYear) year = maxYear;
+        if (!year || year < minYear) return -5;
+        if (year > maxYear) return 100;
         return ((year - minYear) / totalYears) * 100;
+    }
+    
+    function getGapWidth(m, w) {
+        if (!m || !w) return 0;
+        return Math.abs(yearToPosition(w) - yearToPosition(m));
     }
 
     function nextRight() {
@@ -73,241 +81,282 @@
     }
 </script>
 
-<div class="timeline-container">
-    <header class="timeline-header">
-        <div class="timeline-axis">
-            {#each timelineMarkers as marker}
-                <div class="marker-group" style="left: {yearToPosition(marker.year)}%;">
-                    <span class="marker-label">{marker.name}</span>
-                    <div class="marker-point"></div>
-                </div>
-            {/each}
-        </div>
-    </header>
+<section class="sticky-viewport">
+    <div class="glass-container">
+        
+        <header class="chart-header">
+            <div class="header-left">
+                <span class="step-indicator">{(currentIndex + 1).toString().padStart(2, '0')} / {rightsData.length.toString().padStart(2, '0')}</span>
+                
+                {#key currentRight.title}
+                    <div class="text-wrapper" in:fly={{ x: -20, duration: 1000, opacity: 0 }}>
+                        <h2>{currentRight.title}</h2>
+                        <span class="subtitle">{currentRight.subtitle}</span>
+                    </div>
+                {/key}
+            </div>
+            
+            <div class="header-right">
 
-    <main class="chart-grid">
-        {#each countries as country, i}
-            <div class="country-row">
-                <div class="country-label">
-                    <span>{country}</span>
-                    <span class="flag">{countryFlags[country]}</span>
+                
+                <div class="nav-controls">
+                    <button on:click={prevRight} aria-label="Previous">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <button on:click={nextRight} aria-label="Next">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
                 </div>
-                <div class="data-track">
-                    {#if currentRight.data[country] !== null}
-                        <div 
-                            class="data-point-group" 
-                            style="left: {yearToPosition(currentRight.data[country])}%;"
-                            title="{country}: {currentRight.data[country]}"
-                        >
-                            <div class="data-point"></div>
-                            <span class="data-year">{currentRight.data[country]}</span>
-                        </div>
-                    {/if}
+                                <div class="legend">
+                    <div class="legend-item"><span class="dot-sample men"></span> Men</div>
+                    <div class="legend-item"><span class="dot-sample women"></span> Women</div>
                 </div>
             </div>
-        {/each}
-    </main>
+        </header>
 
-    <footer class="timeline-footer">
-        <div class="year-labels">
-            {#each [1600, 1700, 1800, 1900, 2000] as year}
-                <span style="left: {yearToPosition(year)}%;">{year}</span>
-            {/each}
-        </div>
+        <main class="chart-body">
+            <div class="grid-lines">
+                {#each timelineMarkers as marker}
+                    <div class="grid-line" style="left: {yearToPosition(marker.year)}%;">
+                        <span class="grid-year">{marker.name}</span>
+                    </div>
+                {/each}
+            </div>
 
-        <div class="navigation">
-            <button on:click={prevRight} aria-label="Previous right">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-            </button>
-            <h2 class="right-title">{currentRight.title}</h2>
-            <button on:click={nextRight} aria-label="Next right">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-            </button>
-        </div>
-    </footer>
-</div>
+            <div class="rows-container">
+                {#each countries as country}
+                    {@const d = currentRight.data[country]}
+                    <div class="country-row">
+                        <div class="country-meta">
+                            <span class="flag">{countryFlags[country]}</span>
+                            <span class="name">{country}</span>
+                        </div>
+                        
+                        <div class="track">
+                            {#if d && d.w}
+                                {#if d.m}
+                                    <div class="gap-line" 
+                                         style="left: {yearToPosition(d.m)}%; width: {getGapWidth(d.m, d.w)}%;">
+                                    </div>
+
+                                    <div class="data-point-wrapper men-wrapper" 
+                                         style="left: {yearToPosition(d.m)}%;">
+                                        <div class="data-point men-point"></div>
+                                        <span class="year-label below">{d.m === 1600 ? '<1600' : d.m}</span>
+                                    </div>
+                                {/if}
+                                
+                                <div class="data-point-wrapper women-wrapper" 
+                                     style="left: {yearToPosition(d.w)}%;">
+                                    <div class="data-point women-point"></div>
+                                    <span class="year-label above">{d.w}</span>
+                                </div>
+                            {:else}
+                                <span class="no-data">Not yet achieved</span>
+                            {/if}
+                        </div>
+                    </div>
+                {/each}
+            </div>
+        </main>
+    </div>
+</section>
 
 <style>
+    /* Typography & Variables */
     :root {
-        --bg-color: #fdfdfd;
-        --text-color: #333;
-        --border-color: #e0e0e0;
-        --point-color: #e56d7c;
-        --point-size: 18px;
-        --font-family: 'Georgia', serif;
+        --glass-bg: rgba(255, 255, 255, 0.25);
+        --glass-border: rgba(255, 255, 255, 0.4);
+        --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        --primary: #333;
+        --accent: #e56d7c;
+        --men-color: #6c757d;
+        --font-serif: "Bookmania", "Georgia", serif;
+        --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
-    .timeline-container {
-        font-family: var(--font-family);
-        background-color: var(--bg-color);
-        color: var(--text-color);
-        width: 900px;
-        margin: 2rem auto;
-        padding: 2rem;
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    }
-
-    .timeline-header {
-        padding: 0 2rem;
-        margin-bottom: 1rem;
-    }
-
-    .timeline-axis {
-        position: relative;
+    /* Layout Containers */
+    .sticky-viewport {
+        position: sticky;
+        top: 0;
         width: 100%;
-        height: 30px;
-        border-bottom: 1px solid var(--text-color);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        z-index: 100;
     }
 
-    .marker-group {
-        position: absolute;
-        bottom: -8px;
-        transform: translateX(-50%);
-        text-align: center;
-    }
-    
-    .marker-label {
-        font-size: 0.8rem;
-        color: #666;
-        position: absolute;
-        bottom: 15px;
-        white-space: nowrap;
-        transform: translateX(-50%);
-        left: 50%;
+    .glass-container {
+        width: 90%;
+        max-width: 1200px;
+        background: var(--glass-bg);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid var(--glass-border);
+        border-radius: 24px;
+        padding: 3rem;
+        box-shadow: var(--glass-shadow);
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
     }
 
-    .marker-point {
-        width: 8px;
-        height: 8px;
-        background-color: var(--text-color);
-        border-radius: 50%;
+    /* --- HEADER STYLING (FIXED LAYOUT) --- */
+    .chart-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--glass-border);
+        min-height: 80px; /* Prevents height jumping */
     }
 
-    .chart-grid {
+    .header-left {
         display: flex;
         flex-direction: column;
         gap: 0.5rem;
-        padding: 0 2rem;
-    }
-
-    .country-row {
-        display: grid;
-        grid-template-columns: 120px 1fr;
-        align-items: center;
-        height: 50px;
-        border-bottom: 1px solid var(--border-color);
-    }
-    
-    .country-row:last-child {
-        border-bottom: none;
-    }
-
-    .country-label {
-        font-size: 1rem;
-        font-weight: bold;
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-    }
-    
-    .flag {
-        font-size: 1.2rem;
-    }
-
-    .data-track {
+        flex: 1; /* Takes up all available space on left */
         position: relative;
-        width: 100%;
-        height: 100%;
     }
 
-    /* --- MODIFIED STYLES --- */
-
-    /* NEW: Container for the dot and its year label. */
-    .data-point-group {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        transition: left 0.4s ease-in-out;
+    .header-right {
         display: flex;
-        align-items: center;
-        gap: 8px; /* Space between dot and year */
-        cursor: pointer;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 1rem;
+        flex-shrink: 0; /* Prevents right side from shrinking */
+        width: 200px; /* Fixed width for right side keeps legend stable */
     }
 
-    /* ADJUSTED: The dot itself no longer needs positioning styles. */
-    .data-point {
-        width: var(--point-size);
-        height: var(--point-size);
-        background-color: var(--point-color);
-        border-radius: 50%;
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    .step-indicator {
+        font-family: var(--font-sans);
+        font-size: 0.85rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #666;
     }
-    
-    /* ADJUSTED: The hover effect is now on the group to scale the point. */
-    .data-point-group:hover .data-point {
-        transform: scale(1.2);
-        box-shadow: 0 0 10px rgba(229, 109, 124, 0.7);
+
+    /* Text wrapper handles the Slide transition without jumping */
+    .text-wrapper {
+        display: block;
     }
-    .data-year {
-        font-size: 0.9rem;
-        font-weight: 600;
-        color: #444;
-        font-family: "Bookmania", serif;
+
+    .header-left h2 {
+        font-family: var(--font-serif);
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 0;
+        line-height: 1;
+        color: var(--primary);
         white-space: nowrap;
     }
 
-    .timeline-footer {
-        margin-top: 1rem;
-        padding: 0 2rem;
-    }
-    
-    .year-labels {
-        position: relative;
-        width: 100%;
-        height: 20px;
-        color: #888;
-        font-size: 0.8rem;
-    }
-    
-    .year-labels span {
-        position: absolute;
-        transform: translateX(-50%);
+    .subtitle {
+        font-family: var(--font-serif);
+        font-size: 1.2rem;
+        color: #555;
+        font-style: italic;
+        display: block;
+        margin-top: 5px;
     }
 
-    .navigation {
+    /* Legend - Fixed Position */
+    .legend {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-top: 2rem;
-        user-select: none;
+        gap: 15px;
+        font-size: 0.8rem;
+        font-family: var(--font-sans);
+        color: #555;
+        background: rgba(255,255,255,0.4);
+        padding: 6px 14px;
+        border-radius: 20px;
+    }
+    .legend-item { display: flex; align-items: center; gap: 6px; }
+    .dot-sample { width: 10px; height: 10px; border-radius: 50%; display: block; }
+    .dot-sample.men { background: var(--men-color); }
+    .dot-sample.women { background: var(--accent); }
+
+    .nav-controls {
+        display: flex;
+        gap: 1rem;
     }
 
-    .right-title {
-        font-size: 1.5rem;
-        font-weight: normal;
-        margin: 0;
-        text-align: center;
-        flex-grow: 1;
-    }
-
-    .navigation button {
-        background: none;
-        border: 1px solid var(--border-color);
+    button {
+        background: rgba(255,255,255,0.4);
+        border: 1px solid var(--glass-border);
+        width: 48px;
+        height: 48px;
         border-radius: 50%;
-        width: 40px;
-        height: 40px;
         cursor: pointer;
         display: flex;
-        justify-content: center;
         align-items: center;
-        color: #555;
-        transition: background-color 0.2s, border-color 0.2s;
+        justify-content: center;
+        color: var(--primary);
+        transition: all 0.2s ease;
     }
 
-    .navigation button:hover {
-        background-color: #f0f0f0;
-        border-color: #ccc;
+    button:hover {
+        background: white;
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    /* Chart Body & Grid */
+    .chart-body { position: relative; padding-top: 1rem; }
+    .grid-lines { position: absolute; top: 0; bottom: 0; left: 120px; right: 0; pointer-events: none; }
+    .grid-line { position: absolute; height: 100%; border-left: 1px dashed rgba(0,0,0,0.1); }
+    .grid-year { position: absolute; top: -25px; transform: translateX(-50%); font-size: 0.8rem; color: #888; font-family: var(--font-sans); }
+
+    /* Rows */
+    .rows-container { display: flex; flex-direction: column; gap: 1.5rem; }
+    .country-row { display: flex; align-items: center; height: 32px; }
+    .country-meta { width: 140px; display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .flag { font-size: 1.5rem; }
+    .name { font-family: var(--font-sans); font-weight: 600; font-size: 0.95rem; color: var(--primary); }
+    .track { flex-grow: 1; height: 32px; position: relative; display: flex; align-items: center; }
+
+    /* Data Visualization */
+    .gap-line {
+        position: absolute; height: 2px; top: 50%; transform: translateY(-50%);
+        background: linear-gradient(to right, var(--men-color), var(--accent));
+        opacity: 0.4; transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .data-point-wrapper {
+        position: absolute; transform: translateX(-50%);
+        display: flex; flex-direction: column; align-items: center;
+        transition: left 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        cursor: pointer; z-index: 5;
+    }
+
+    .data-point { width: 16px; height: 16px; border-radius: 50%; transition: transform 0.2s ease; }
+    .men-point { background: var(--men-color); width: 12px; height: 12px; opacity: 0.8; }
+    .women-point { background: var(--accent); border: 3px solid rgba(255,255,255,0.8); box-shadow: 0 2px 8px rgba(229, 109, 124, 0.4); }
+
+    .year-label {
+        position: absolute; font-size: 0.85rem; font-weight: 700; opacity: 0;
+        transition: all 0.2s ease; font-family: var(--font-sans);
+        background: rgba(255,255,255,0.9); padding: 2px 6px; border-radius: 4px; pointer-events: none; white-space: nowrap;
+    }
+    
+    .year-label.above { top: -25px; color: var(--accent); transform: translateY(5px); }
+    .year-label.below { bottom: -25px; color: var(--men-color); transform: translateY(-5px); }
+
+    .data-point-wrapper:hover { z-index: 10; }
+    .data-point-wrapper:hover .data-point { transform: scale(1.3); }
+    .data-point-wrapper:hover .year-label { opacity: 1; transform: translateY(0); }
+    .no-data { font-size: 0.8rem; color: #999; font-style: italic; padding-left: 1rem; }
+
+    @media (max-width: 768px) {
+        .glass-container { padding: 1.5rem; width: 95%; }
+        .header-left h2 { font-size: 1.5rem; white-space: normal; } /* Allow wrapping on mobile */
+        .header-right { width: auto; align-items: flex-start; } /* Stack on mobile */
+        .chart-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+        .country-meta { width: 50px; }
+        .name { display: none; }
+        .grid-lines { left: 50px; }
+        .legend { display: none; }
     }
 </style>
