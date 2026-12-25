@@ -2,104 +2,143 @@
     import { onMount } from "svelte";
     import gsap from "gsap";
     import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
-    import Lenis from "@studio-freight/lenis";
     import RightsTimeline from "$lib/components/RightsTimeline.svelte";
     import ScrollyChart from "$lib/components/ScrollyChart.svelte";
     import BlueprintScroll from "$lib/components/BlueprintScroll.svelte";
-    import Awards from "$lib/components/Awards.svelte";
     import Gallery from "$lib/components/Gallery.svelte";
     import FloatingBubbles from "$lib/components/FloatingBubbles.svelte";
+    import { setupStoryBackdrop } from "$lib/story-backdrop.js";
+
+    let page;
+    let backdrop;
 
     onMount(() => {
         gsap.registerPlugin(ScrollTrigger);
-        const lenis = new Lenis();
+        const media = gsap.matchMedia();
+        let disposed = false;
+        let refreshFrame;
+        const refresh = () => {
+            if (disposed) return;
+            cancelAnimationFrame(refreshFrame);
+            refreshFrame = requestAnimationFrame(() => {
+                if (!disposed) {
+                    ScrollTrigger.sort();
+                    ScrollTrigger.refresh();
+                }
+            });
+        };
 
-        function raf(time) {
-            lenis.raf(time);
-            requestAnimationFrame(raf);
-        }
+        media.add("(prefers-reduced-motion: no-preference)", () => {
+            gsap.set(page.querySelector(".final-section"), { background: "transparent" });
+            gsap.to(".pudding-title", {
+                opacity: 0,
+                yPercent: -25,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: ".title-wrapper",
+                    start: "top top",
+                    end: "bottom 20%",
+                    scrub: true,
+                },
+            });
 
-        requestAnimationFrame(raf);
-        lenis.on("scroll", ScrollTrigger.update);
+            // These reading beats stay in document flow. Only the complete text
+            // block moves; there is no pin, delayed reveal, or nested author tween.
+            page.querySelectorAll(":scope > .story-section").forEach((section) => {
+                const content = section.querySelector(".story-content");
+                const travel = () => Math.min(window.innerHeight * 0.2, 180);
+                gsap.fromTo(content, { y: travel }, {
+                    y: () => -travel(),
+                    ease: "none",
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top bottom",
+                        end: "bottom top",
+                        scrub: true,
+                        invalidateOnRefresh: true,
+                    },
+                });
+            });
+            return setupStoryBackdrop(page, backdrop);
+        }, page);
 
-        gsap.ticker.add((time) => {
-            lenis.raf(time * 1000);
-        });
+        // Pin only when the complete introduction fits comfortably on screen.
+        // Small windows and reduced-motion readers get the same content in normal flow.
+        media.add("(min-width: 900px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)", () => {
+            const intro = page.querySelector(".scroll-section");
+            const select = gsap.utils.selector(intro);
+            const content = intro.querySelector(".scroll-viz-section");
+            let introContext;
+            let isPinned = false;
+            let active = true;
+            const updatePin = () => {
+                if (!active) return;
+                const styles = getComputedStyle(intro);
+                const contentHeight = content.offsetHeight
+                    + parseFloat(styles.paddingTop) + parseFloat(styles.paddingBottom);
+                const fits = contentHeight <= window.innerHeight;
+                if (fits === isPinned) return;
+                introContext?.revert();
+                isPinned = fits;
+                if (fits) introContext = gsap.context(() => {
+                    const introTl = gsap.timeline({
+                        scrollTrigger: {
+                            trigger: intro,
+                            start: "top top",
+                            end: () => `+=${window.innerHeight * 1.5}`,
+                            scrub: true,
+                            pin: true,
+                            anticipatePin: 1,
+                            invalidateOnRefresh: true,
+                            refreshPriority: 10,
+                        },
+                    });
 
-        gsap.ticker.lagSmoothing(0);
+                    introTl
+                        .fromTo(select(".intro-title"), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 })
+                        .fromTo(select(".intro-subtitle"), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, "-=0.1")
+                        .fromTo(select(".timeline-line"), { scaleX: 0 }, { scaleX: 1, duration: 1.6, ease: "none" })
+                        .fromTo(select(".timeline-point-group"), { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.35 }, "<")
+                        .fromTo(select(".timeline-caption"), { opacity: 0 }, { opacity: 1, duration: 0.4 })
+                        .to({}, { duration: 0.4 });
+                }, intro);
+                refresh();
+            };
+            updatePin();
+            const observer = new ResizeObserver(updatePin);
+            observer.observe(content);
+            window.addEventListener("resize", updatePin);
+            return () => {
+                active = false;
+                observer.disconnect();
+                window.removeEventListener("resize", updatePin);
+                introContext?.revert();
+            };
+        }, page);
 
-        gsap.to(".pudding-title", {
-            opacity: 0,
-            yPercent: -50,
-            ease: "power1.in",
-            scrollTrigger: {
-                trigger: ".pudding-section",
-                start: "top top",
-                end: "bottom center",
-                scrub: true,
-            },
-        });
-
-        const introTl = gsap.timeline({
-            scrollTrigger: {
-                trigger: ".scroll-section",
-                start: "top top",
-                end: "+=2000",
-                scrub: true,
-                pin: true,
-            },
-        });
-
-        introTl
-            .to(".intro-title", { opacity: 1, y: 0, duration: 0.5 })
-            .to(".intro-subtitle", { opacity: 1, y: 0, duration: 0.5 }, "-=0.2")
-
-            .to(
-                ".timeline-line",
-                { width: "100%", duration: 2, ease: "power1.inOut" },
-                "+=0.5",
-            )
-            .to(
-                ".point-1 .timeline-point, .point-1 .timeline-label",
-                { opacity: 1, scale: 1, y: 0, duration: 0.4, stagger: 0.1 },
-                "-=2.0",
-            )
-            .to(
-                ".point-2 .timeline-point, .point-2 .timeline-label",
-                { opacity: 1, scale: 1, y: 0, duration: 0.4, stagger: 0.1 },
-                "-=1.5",
-            )
-            .to(
-                ".point-3 .timeline-point, .point-3 .timeline-label",
-                { opacity: 1, scale: 1, y: 0, duration: 0.4, stagger: 0.1 },
-                "-=1.0",
-            )
-            .to(
-                ".point-4 .timeline-point, .point-4 .timeline-label",
-                { opacity: 1, scale: 1, y: 0, duration: 0.4, stagger: 0.1 },
-                "-=0.5",
-            )
-            .to(".timeline-caption", { opacity: 1, y: 0, duration: 1 }, "+=0.2")
-            .to(".footnote", { opacity: 1, y: 0, duration: 1 }, "<")
-            .to(".question", { opacity: 1, y: 0, duration: 1 }, "+=0.5")
-            .to(".quote", { opacity: 1, y: 0, duration: 1.5 }, "+=0.5")
-            .to(".quote-author", { opacity: 1, y: 0, duration: 1 }, "-=0.5")
-            .to(".relook-text", { opacity: 1, y: 0, duration: 1 }, "+=0.5");
-
-        const TimelineChart = gsap.timeline({
-            scrollTrigger: {
-                pin: true,
-            },
-        });
+        const pageObserver = new ResizeObserver(refresh);
+        pageObserver.observe(page);
+        refresh();
+        document.fonts?.ready.then(refresh);
+        window.addEventListener("load", refresh, { once: true });
 
         return () => {
-            ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
-            lenis.destroy();
+            disposed = true;
+            cancelAnimationFrame(refreshFrame);
+            pageObserver.disconnect();
+            window.removeEventListener("load", refresh);
+            media.revert();
         };
     });
 </script>
 
-<main>
+<svelte:head>
+    <title>Women and Systematic Erasure</title>
+    <meta name="description" content="An interactive visual essay on women's contributions, the male default, and systematic erasure." />
+</svelte:head>
+
+<div class="page-backdrop" bind:this={backdrop} aria-hidden="true"></div>
+<main bind:this={page}>
     <section class="pudding-section">
         <div class="title-wrapper">
             <FloatingBubbles />
@@ -176,12 +215,12 @@
         </div>
     </section>
 
-    <section>
-        <blockquote class="quote reveal">But, is it really?</blockquote>
+    <section class="story-section">
+        <blockquote class="quote reveal story-content">But, is it really?</blockquote>
     </section>
 
-    <section>
-        <blockquote class="quote reveal">
+    <section class="story-section">
+        <blockquote class="quote reveal story-content">
             “Representation of the world, like the world itself, is the work of<br
             />
             men; they describe it from their own point of view, which they<br />
@@ -192,8 +231,8 @@
         </blockquote>
     </section>
 
-    <section>
-        <blockquote class="quote reveal">
+    <section class="story-section">
+        <blockquote class="quote reveal story-content">
             Let's take a relook at this timeline and see where Women, the other<br
             />
             half of the population were during this time...
@@ -204,8 +243,8 @@
         <RightsTimeline />
     </section>
 
-    <section>
-        <div class="scroll-viz-section">
+    <section class="story-section">
+        <div class="scroll-viz-section story-content">
             <h2 class="intro-title reveal-text">Myth of Meritocracy</h2>
             <p class="intro-subtitle reveal-text">
                 <span class="highlight"> Matilda Effect</span>, a term coined by
@@ -216,19 +255,19 @@
         </div>
     </section>
 
-    <section>
-            <ScrollyChart />
+    <section class="component-section">
+        <ScrollyChart />
     </section>
 
-    <section>
-        <blockquote class="quote reveal">
+    <section class="story-section">
+        <blockquote class="quote reveal story-content">
             Women were always there.<br />
             They were just written out of the story.
         </blockquote>
     </section>
 
-    <section>
-        <blockquote class="quote reveal">
+    <section class="story-section">
+        <blockquote class="quote reveal story-content">
             Erasure is not a bug;<br />
             it's a feature of a system that defaults to male authority and genius.
         </blockquote>
@@ -247,8 +286,8 @@
         </div>
     </section> -->
 
-    <section>
-        <div class="new">
+    <section class="story-section">
+        <div class="chapter-intro story-content">
             <h2>The Blueprint: A World Designed Against You</h2>
             <p>
                 The Male Default is not just in our history books. It's in the
@@ -258,7 +297,7 @@
         </div>
     </section>
 
-    <section>
+    <section class="component-section">
         <BlueprintScroll />
     </section>
 
@@ -272,15 +311,18 @@
         <Awards />
     </section> -->
 
-    <section>
-        <div class="scroll-viz-section">
-            <h2 class="intro-title reveal-text">The Gallery of the Erased</h2>
-            <Gallery />
+    <section id="gallery" class="story-section">
+        <div class="chapter-intro gallery-intro story-content">
+            <h2 id="gallery-title">The Gallery of the Erased</h2>
         </div>
     </section>
 
-    <section class="final-section">
-        <blockquote class="quote reveal">
+    <section class="gallery-section" aria-labelledby="gallery-title">
+        <Gallery />
+    </section>
+
+    <section class="final-section story-section">
+        <blockquote class="quote reveal story-content">
             “I measure the progress of a community by the degree<br /> of
             progress which women have achieved.”
             <footer class="quote-author reveal">― Bhim Rao Ambedkar</footer>
@@ -289,11 +331,30 @@
 </main>
 
 <style>
-    .new {
- z-index: 10;
- backdrop-filter: blur(10px);
- padding: 5rem;
- text-align: center;
+    .chapter-intro {
+        max-width: 1000px;
+        padding: clamp(0rem, 4vw, 5rem);
+        text-align: center;
+    }
+    .gallery-intro h2 { margin: 0; }
+    .page-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background-color: #ffb7ce;
+        opacity: 0;
+        pointer-events: none;
+    }
+    main { position: relative; z-index: 1; width: 100%; }
+    .gallery-section {
+        display: block;
+        padding: clamp(3rem, 7vw, 7rem) clamp(1rem, 3vw, 3rem);
+        scroll-margin-top: 1rem;
+    }
+    .component-section {
+        display: block;
+        min-height: 0;
+        padding: 0;
     }
     .highlight {
         font-weight: 700;
@@ -304,7 +365,7 @@
     }
 
     section {
-        min-height: 100vh;
+        min-height: 100svh;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -324,7 +385,7 @@
 
     .title-wrapper {
         width: 100%;
-        min-height: 100vh;
+        min-height: 100svh;
         justify-content: center;
         display: flex;
         align-items: center;
@@ -333,23 +394,22 @@
     }
 
     .pudding-title {
+        position: relative;
+        z-index: 2;
         font-family: "antiquarian-scribe", sans-serif;
-        font-size: clamp(4rem, 12vw, 8rem);
+        font-size: clamp(2.7rem, 10vw, 8rem);
         line-height: 1.2;
         margin: 0;
     }
 
     .intro-subtitle {
-        font-family: "Bookmania", sans-serif;
+        font-family: "bookmania", Georgia, serif;
         font-size: clamp(1.2rem, 2vw, 1.6rem);
         margin-top: 2rem;
-        opacity: 0;
-        transform: translateY(20px);
     }
 
     .disclosure-wrapper {
         margin-top: 2rem;
-        transform: translateY(50px);
         max-width: 80ch;
         padding-bottom: 5rem;
         margin: 0 auto;
@@ -384,47 +444,45 @@
 
     .scroll-viz-section {
         max-width: 900px;
-        width: 90%;
+        width: 100%;
         padding: 2rem;
         text-align: center;
         color: #333;
     }
 
-    .reveal-text {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
     .visual-timeline-wrapper {
         position: relative;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1rem;
+        align-items: stretch;
         width: 100%;
+        margin: 2rem 0;
     }
 
     .timeline-line {
         position: absolute;
         height: 2px;
         background-color: #333;
-        top: 50%;
-        left: 0;
-        transform: translateY(35px);
-        width: 0%;
+        bottom: 5px;
+        left: 12.5%;
+        width: 75%;
+        transform-origin: left center;
     }
 
     .timeline-point-group {
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: flex-end;
         gap: 15px;
     }
 
     .timeline-label {
         font-family: "bookmania", serif;
         font-size: clamp(0.8rem, 2vw, 1rem);
-        opacity: 0;
-        transform: translateY(10px);
+        margin: 0;
+        max-width: 20ch;
     }
 
     .timeline-point {
@@ -432,8 +490,7 @@
         height: 12px;
         background-color: #333;
         border-radius: 50%;
-        transform: scale(0);
-        opacity: 0;
+        flex-shrink: 0;
         z-index: 2;
     }
 
@@ -451,7 +508,7 @@
         font-style: italic;
         font-size: clamp(1.5rem, 4vw, 2rem);
         line-height: 1.6;
-        padding-left: 1.5rem;
+        max-width: 1000px;
         margin: 2rem 0;
         text-align: center;
     }
@@ -463,9 +520,7 @@
         font-size: 1rem;
     }
 
-    .final-section {
-        background: linear-gradient(to bottom, #fff9c4, #ffb7ce);
-    }
+    .final-section { background: linear-gradient(to bottom, #fff9c4, #ffb7ce); }
 
     h2 {
         font-family: "lores-22-serif", sans-serif;
@@ -473,10 +528,22 @@
         font-style: normal;
         font-size: clamp(2.5rem, 6vw, 4rem);
         margin-bottom: 1rem;
-        color: #b56576;
+        color: #974557;
     }
     p {
         font-size: clamp(1rem, 2.5vw, 1.2rem);
         line-height: 1.7;
+    }
+    @media (max-width: 600px) {
+        section { padding: 2rem 1.25rem; }
+        .scroll-viz-section { padding: 1rem 0; }
+        .pudding-section { padding-top: 0; }
+        .disclosure-wrapper { padding-bottom: 2rem; }
+        .visual-timeline-wrapper { gap: 0.5rem; }
+        .timeline-label { font-size: 0.8rem; line-height: 1.5; }
+        h2 { font-size: clamp(2rem, 8vw, 2.8rem); overflow-wrap: break-word; }
+        blockquote.quote { font-size: 1.4rem; }
+        blockquote br { display: none; }
+        .quote-author { text-align: center; }
     }
 </style>

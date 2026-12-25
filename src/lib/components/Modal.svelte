@@ -1,97 +1,112 @@
-<!-- Modal.svelte -->
 <script>
-  import { createEventDispatcher, onMount, onDestroy } from 'svelte';
+  import { createEventDispatcher, onMount } from 'svelte';
+  import PioneerDetails from './PioneerDetails.svelte';
 
   export let pioneer;
   const dispatch = createEventDispatcher();
+  let dialog;
+  let closeButton;
+  let backdropPointerDown = false;
 
   function close() {
     dispatch('close');
   }
 
-  function handleKeydown(event) {
-    if (event.key === 'Escape') {
-      close();
-    }
+  function handleBackdropClick(event) {
+    if (backdropPointerDown && event.target === dialog) close();
+    backdropPointerDown = false;
   }
 
   onMount(() => {
-    window.addEventListener('keydown', handleKeydown);
-  });
+    const modalDialog = dialog;
+    const previouslyFocused = document.activeElement;
+    const root = document.documentElement;
+    const body = document.body;
+    const previousRootOverflow = root.style.overflow;
+    const previousBodyOverflow = body.style.overflow;
+    const previousBodyPadding = body.style.paddingRight;
+    const scrollbarWidth = window.innerWidth - root.clientWidth;
+    const hasStableScrollbarGutter = getComputedStyle(root).getPropertyValue('scrollbar-gutter').includes('stable');
 
-  onDestroy(() => {
-    window.removeEventListener('keydown', handleKeydown);
+    // Keep the document at its current scroll position while the dialog scrolls.
+    if (scrollbarWidth > 0 && !hasStableScrollbarGutter) {
+      body.style.paddingRight = `${parseFloat(getComputedStyle(body).paddingRight) + scrollbarWidth}px`;
+    }
+    root.style.overflow = 'hidden';
+    body.style.overflow = 'hidden';
+    modalDialog.showModal();
+    closeButton.focus({ preventScroll: true });
+
+    return () => {
+      modalDialog.close();
+      root.style.overflow = previousRootOverflow;
+      body.style.overflow = previousBodyOverflow;
+      body.style.paddingRight = previousBodyPadding;
+      if (previouslyFocused instanceof HTMLElement && previouslyFocused.isConnected) {
+        previouslyFocused.focus({ preventScroll: true });
+      }
+    };
   });
 </script>
 
-<div class="modal-backdrop" on:click={close}>
-  <div class="modal-content" on:click|stopPropagation role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <button class="close-button" on:click={close} aria-label="Close modal">&times;</button>
-    <img src={pioneer.imageUrl} alt="Portrait of {pioneer.name}" on:error={(e) => e.target.src='https://placehold.co/400x400/CCCCCC/FFFFFF?text=Image+Not+Found'}/>
-    <div class="text-content">
-        <h2 id="modal-title">{pioneer.name}</h2>
-        <h4>Field: {pioneer.field}</h4>
-        <p><strong>Contribution:</strong> {pioneer.contribution}</p>
-        <p><strong>What Happened:</strong> {pioneer.credit}</p>
+<!-- The native dialog supplies focus containment and makes the page behind it inert. -->
+<dialog
+  bind:this={dialog}
+  class="modal-backdrop"
+  aria-labelledby="modal-title"
+  on:cancel|preventDefault={close}
+  on:pointerdown={(event) => backdropPointerDown = event.target === dialog}
+  on:click={handleBackdropClick}
+>
+  <div class="modal-content">
+    <div class="modal-toolbar">
+      <button bind:this={closeButton} type="button" class="close-button" on:click={close} aria-label="Back to gallery">← <span>Back to gallery</span></button>
     </div>
+    <PioneerDetails {pioneer} titleId="modal-title" />
   </div>
-</div>
+</dialog>
 
 <style>
   .modal-backdrop {
     position: fixed;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.7);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 100;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    padding: max(0.75rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right)) max(0.75rem, env(safe-area-inset-bottom)) max(0.75rem, env(safe-area-inset-left));
+    background: transparent;
+    color: var(--archive-ink);
+    overflow: hidden;
+    overscroll-behavior: contain;
   }
+  .modal-backdrop[open] { display: flex; justify-content: center; align-items: center; }
+  .modal-backdrop::backdrop { background: rgba(68, 44, 68, 0.2); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
   .modal-content {
-    background: white;
-    padding: 2rem;
-    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid var(--archive-glass-border);
+    border-radius: 24px;
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    box-shadow: 0 8px 32px rgba(91, 64, 115, 0.12);
     max-width: 600px;
-    width: 90%;
+    width: 100%;
     position: relative;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-    max-height: 90vh;
+    max-height: 100%;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
     text-align: left;
+    overflow-wrap: anywhere;
   }
-  .close-button {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    background: none;
-    border: none;
-    font-size: 2rem;
-    cursor: pointer;
-    color: #333;
-    line-height: 1;
-  }
-  img {
-      width: 100%;
-      height: auto;
-      max-height: 300px;
-      object-fit: contain;
-      border-radius: 8px;
-      margin-bottom: 1rem;
-  }
-  h2 {
-      margin-top: 0;
-      font-size: 2rem;
-  }
-  h4 {
-      font-size: 1.1rem;
-      color: #555;
-      margin-bottom: 1rem;
-  }
-  p {
-      margin-bottom: 1rem;
-      line-height: 1.6;
+  .modal-toolbar { position: sticky; top: 0; z-index: 1; padding: 0.4rem 0.75rem; background: rgba(255, 255, 255, 0.7); border-bottom: 1px solid var(--archive-line); }
+  .close-button { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.6rem; min-height: 44px; background: transparent; border: none; border-radius: 8px; font-size: 1.3rem; cursor: pointer; color: var(--archive-accent); }
+  .close-button span { font: 1.1rem 'lores-22-serif', Georgia, serif; }
+  .close-button:hover { background: rgba(255, 183, 206, 0.35); }
+  @media (max-width: 600px) {
+    .modal-backdrop { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+    .modal-content { height: 100%; border-radius: 0; border: 0; }
   }
 </style>

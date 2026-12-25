@@ -1,0 +1,395 @@
+{
+  "ada": {
+    "src": "/assets/ada_lovelace.png",
+    "pixelated": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpenter_portrait_of_Ada_Lovelace_-_detail.png",
+    "credit": "Margaret Sarah Carpenter, 1836; existing project pixel artwork",
+    "license": "Public domain source painting",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "tone": "original"
+  },
+  "a.": {
+    "name": "A. Lalitha",
+    "src": "/assets/portraits/originals/a-lalitha.png",
+    "sourceUrl": "https://www.magnificentwomen.co.uk/1/post/2019/08/76-ayyalasomayajula-lalitha.html",
+    "originalUrl": "https://www.magnificentwomen.co.uk/uploads/4/0/3/7/40379829/lalitha-at-icwes1_orig.png",
+    "credit": "Unknown photographer; via Magnificent Women / Nina C. Baker",
+    "license": "Not stated on source",
+    "licenseUrl": null,
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.5,
+      "y": 0.2,
+      "zoom": 2.0
+    }
+  },
+  "alice": {
+    "name": "Alice Ball",
+    "src": "/assets/portraits/originals/alice-ball.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alice_Augusta_Ball.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alice_Augusta_Ball.jpg",
+    "credit": "Unknown photographer; University of Hawaii via Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "colorStatus": "monochrome",
+    "tone": "warm",
+    "crop": {
+      "x": 0.6,
+      "y": 0.46,
+      "zoom": 1.35
+    }
+  },
+  "alice1": {
+    "name": "Alice Guy-Blaché",
+    "src": "/assets/portraits/originals/alice-guy-blache.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guy-Alice-Gaumont_1906.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Guy-Alice-Gaumont_1906.jpg",
+    "credit": "Unknown photographer; Histoire du Cinema (1947) via Wikimedia Commons",
+    "license": "Public domain (anonymous work)",
+    "licenseUrl": null,
+    "colorStatus": "monochrome",
+    "tone": "warm",
+    "crop": {
+      "x": 0.49,
+      "y": 0.4,
+      "zoom": 1.25
+    }
+  },
+  "amrita": {
+    "name": "Amrita Sher-Gil",
+    "src": "/assets/portraits/originals/amrita-sher-gil.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_Self-Portrait_5_1932_Paris.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Amrita_Sher-Gil_Self-Portrait_5_1932_Paris.jpg",
+    "credit": "Amrita Sher-Gil",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.69,
+      "y": 0.25,
+      "zoom": 3.0
+    }
+  },
+  "anna": {
+    "name": "Anna Atkins",
+    "src": "/assets/portraits/originals/anna-atkins.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_1861.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Anna_Atkins_1861.jpg",
+    "credit": "Unknown photographer; RPS Yorkshire / Major Richard W. Edmeades Collection via Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "monochrome",
+    "tone": "warm",
+    "crop": {
+      "x": 0.465,
+      "y": 0.22,
+      "zoom": 3.5
+    }
+  },
+  "artemisia": {
+    "name": "Artemisia Gentileschi",
+    "src": "/assets/portraits/originals/artemisia-gentileschi.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Self-Portrait_as_a_Lute_Player.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Artemisia_Gentileschi_-_Self-Portrait_as_a_Lute_Player.JPG",
+    "credit": "Artemisia Gentileschi / Wadsworth Atheneum Museum of Art",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.64,
+      "y": 0.29,
+      "zoom": 1.8
+    }
+  },
+  "b.": {
+    "name": "B. Prabha",
+    "src": "/assets/portraits/originals/b-prabha.jpg",
+    "sourceUrl": "https://dagworld.com/b.prabha.html",
+    "originalUrl": "https://d2md03go796vyw.cloudfront.net/media/catalog/product/b/_/b_prabha2.jpg",
+    "credit": "DAG archive; photographer not stated",
+    "license": "Not stated on source",
+    "licenseUrl": null,
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.49,
+      "y": 0.47,
+      "zoom": 3.1
+    }
+  },
+  "barbara": {
+    "name": "Barbara McClintock",
+    "src": "/assets/portraits/originals/barbara-mcclintock.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McClintock.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/McClintock.jpg",
+    "credit": "Cristian472735 (uploader attribution supplied by Wikimedia Commons)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.44,
+      "y": 0.3,
+      "zoom": 1.7
+    }
+  },
+  "berthe": {
+    "name": "Berthe Morisot",
+    "src": "/assets/portraits/originals/berthe-morisot.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg",
+    "credit": "Édouard Manet",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "color painting",
+    "tone": "original",
+    "crop": {
+      "x": 0.45,
+      "y": 0.43,
+      "zoom": 1.8
+    }
+  },
+  "bibha": {
+    "name": "Bibha Chowdhuri",
+    "src": "/assets/portraits/originals/bibha-chowdhuri.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Scientist_Bibha_Chowdhuri.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Indian_Scientist_Bibha_Chowdhuri.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "archival sepia photograph",
+    "tone": "original",
+    "crop": {
+      "x": 0.48,
+      "y": 0.43,
+      "zoom": 1.05
+    }
+  },
+  "camille": {
+    "name": "Camille Claudel",
+    "src": "/assets/portraits/originals/camille-claudel.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victor_%C3%89tienne_Cesson_-_ritratto_di_Camille_Claudel.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Victor_%C3%89tienne_Cesson_-_ritratto_di_Camille_Claudel.jpg",
+    "credit": "Victor Étienne Cesson (1835-1902)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "color painting",
+    "tone": "original",
+    "crop": {
+      "x": 0.5,
+      "y": 0.43,
+      "zoom": 1.5
+    }
+  },
+  "cecilia": {
+    "name": "Cecilia Payne-Gaposchkin",
+    "src": "/assets/portraits/originals/cecilia-payne-gaposchkin.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cecilia_Helena_Payne_Gaposchkin_(1900-1979)_(cropped).jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cecilia_Helena_Payne_Gaposchkin_%281900-1979%29_%28cropped%29.jpg/960px-Cecilia_Helena_Payne_Gaposchkin_%281900-1979%29_%28cropped%29.jpg",
+    "credit": "Smithsonian Institution from United States",
+    "license": "No known copyright restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "colorStatus": "archival black and white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.5,
+      "y": 0.32,
+      "zoom": 1.8
+    }
+  },
+  "chien-shiung": {
+    "name": "Chien-Shiung Wu",
+    "src": "/assets/portraits/originals/chien-shiung-wu.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chien-shiung_Wu_(1912-1997)_-_Flickr_-_Smithsonian_Institution.jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Chien-shiung_Wu_%281912-1997%29_-_Flickr_-_Smithsonian_Institution.jpg/960px-Chien-shiung_Wu_%281912-1997%29_-_Flickr_-_Smithsonian_Institution.jpg",
+    "credit": "Smithsonian Institution from United States",
+    "license": "No known copyright restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "colorStatus": "archival black and white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.74,
+      "y": 0.27,
+      "zoom": 2.0
+    }
+  },
+  "denise": {
+    "name": "Denise Scott Brown",
+    "src": "/assets/portraits/originals/denise-scott-brown.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denise_Scott_Brown.jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Denise_Scott_Brown.jpg/960px-Denise_Scott_Brown.jpg",
+    "credit": "Columbia GSAPP",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "colorStatus": "color photograph",
+    "tone": "original",
+    "crop": {
+      "x": 0.52,
+      "y": 0.3,
+      "zoom": 2.0
+    }
+  },
+  "clara": {
+    "name": "Clara Schumann",
+    "src": "/assets/portraits/originals/clara-schumann.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andreas_Staub_-_Clara_Schumann_(Pastell_1838).png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Andreas_Staub_-_Clara_Schumann_%28Pastell_1838%29.png/250px-Andreas_Staub_-_Clara_Schumann_%28Pastell_1838%29.png",
+    "credit": "Andreas Staub",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "colorStatus": "color pastel portrait",
+    "tone": "original",
+    "crop": {
+      "x": 0.48,
+      "y": 0.34,
+      "zoom": 1.8
+    }
+  },
+  "candace": {
+    "name": "Candace Pert",
+    "src": "/assets/portraits/originals/candace-pert.jpg",
+    "sourceUrl": "https://candacepert.com/gallery/",
+    "originalUrl": "https://candacepert.com/wp-content/uploads/2014/02/gallery_014.jpg",
+    "credit": "Photographer not identified; Candace Pert official website",
+    "license": "Copyright Candace Pert, PhD website; no open reuse license stated",
+    "licenseUrl": "https://candacepert.com/gallery/",
+    "colorStatus": "color photograph",
+    "tone": "original",
+    "crop": {
+      "x": 0.625,
+      "y": 0.26,
+      "zoom": 2.3
+    }
+  },
+  "dr.4": {
+    "name": "Maria Sibylla Merian",
+    "src": "/assets/portraits/originals/maria-sibylla-merian.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bildnis_der_Maria_Sibylla_Merian,_1679.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bildnis_der_Maria_Sibylla_Merian%2C_1679.jpg",
+    "credit": "Jacob Marrel",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "colorStatus": "color-painting",
+    "tone": "original",
+    "crop": {
+      "x": 0.49,
+      "y": 0.37,
+      "zoom": 1.7
+    }
+  },
+  "elizabeth": {
+    "name": "Elizabeth Blackburn",
+    "src": "/assets/portraits/originals/elizabeth-blackburn.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Blackburn_2009-01.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Elizabeth_Blackburn_2009-01.JPG",
+    "credit": "Gerbil",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.51,
+      "y": 0.39,
+      "zoom": 1.3
+    }
+  },
+  "dr.1": {
+    "name": "Esther Lederberg",
+    "src": "/assets/portraits/originals/esther-lederberg.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esther_Lab.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Esther_Lab.jpg",
+    "credit": "Esther M. Zimmer Lederberg",
+    "license": "Attribution",
+    "licenseUrl": null,
+    "colorStatus": "black-and-white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.54,
+      "y": 0.32,
+      "zoom": 2.3
+    }
+  },
+  "dorothy": {
+    "name": "Dorothy Hodgkin",
+    "src": "/assets/portraits/originals/dorothy-hodgkin.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Professor_Dorothy_Hodgkin.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Professor_Dorothy_Hodgkin.jpg",
+    "credit": "University of Bristol",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "colorStatus": "black-and-white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.49,
+      "y": 0.23,
+      "zoom": 2.4
+    }
+  },
+  "dr.2": {
+    "name": "Gladys West",
+    "src": "/assets/portraits/originals/gladys-west.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:181206-F-DT527-087_(cropped).jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/181206-F-DT527-087_%28cropped%29.jpg/960px-181206-F-DT527-087_%28cropped%29.jpg",
+    "credit": "Adrian Cadiz",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "colorStatus": "color",
+    "tone": "original",
+    "crop": {
+      "x": 0.51,
+      "y": 0.4,
+      "zoom": 1.25
+    }
+  },
+  "dr.": {
+    "name": "Gerty Cori",
+    "src": "/assets/portraits/originals/gerty-cori.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerty_Theresa_Cori.jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gerty_Theresa_Cori.jpg/960px-Gerty_Theresa_Cori.jpg",
+    "credit": "National Library of Medicine, Images from the History of Medicine, B05353",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "colorStatus": "black-and-white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.5,
+      "y": 0.35,
+      "zoom": 1.1
+    }
+  },
+  "dr.3": {
+    "name": "Helen Taussig",
+    "src": "/assets/portraits/originals/helen-taussig.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helen_B._Taussig_%C2%A9Lynn_Gilbert.jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Helen_B._Taussig_%C2%A9Lynn_Gilbert.jpg/960px-Helen_B._Taussig_%C2%A9Lynn_Gilbert.jpg",
+    "credit": "Lynn Gilbert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "colorStatus": "black-and-white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.32,
+      "y": 0.365,
+      "zoom": 2.6
+    }
+  },
+  "elizabeth2": {
+    "name": "Elizabeth Blackwell",
+    "src": "/assets/portraits/originals/elizabeth-blackwell.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Head_and_shoulders_portrait_of_Elizabeth_Blackwell,_ca._1875-1885._(20952331789).jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Head_and_shoulders_portrait_of_Elizabeth_Blackwell%2C_ca._1875-1885._%2820952331789%29.jpg/960px-Head_and_shoulders_portrait_of_Elizabeth_Blackwell%2C_ca._1875-1885._%2820952331789%29.jpg",
+    "credit": "Schlesinger Library, RIAS, Harvard University",
+    "license": "No known copyright restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "colorStatus": "black-and-white",
+    "tone": "warm",
+    "crop": {
+      "x": 0.55,
+      "y": 0.45,
+      "zoom": 1.4
+    }
+  }
+}

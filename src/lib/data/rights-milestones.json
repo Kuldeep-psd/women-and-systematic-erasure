@@ -1,0 +1,576 @@
+[
+  {
+    "id": "legal",
+    "title": "Legal Autonomy",
+    "subtitle": "Marriage, property & decision-making",
+    "explanation": "Married women gained independent legal powers through a series of reforms.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "m": null,
+        "w": 1882,
+        "note": "The Married Women’s Property Act 1882 expanded married women’s control of their property in England and Wales. Further reforms to property and family rights followed.",
+        "sources": [
+          {
+            "publisher": "UK Parliament",
+            "title": "Marriage: property and children",
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/relationships/overview/propertychildren/"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "m": null,
+        "w": 1938,
+        "note": "The 1938 reform removed married women’s formal legal incapacity. Husbands still retained powers over the couple’s residence and their wives’ employment.",
+        "sources": [
+          {
+            "publisher": "Assemblée nationale",
+            "title": "Report on equality between women and men",
+            "url": "https://www.assemblee-nationale.fr/14/rapports/r1663.asp"
+          }
+        ]
+      },
+      {
+        "country": "USA",
+        "m": null,
+        "w": 1848,
+        "note": "New York’s 1848 Married Women’s Property Act protected specified property held by married women. This is a selected state milestone: reforms differed across states, and other legal disabilities remained.",
+        "sources": [
+          {
+            "publisher": "University of Wisconsin–Madison",
+            "title": "New York’s Married Women’s Property Act, 1848",
+            "url": "https://wisc.pb.unizin.org/ls261/chapter/ch-5-1-married-womens-property-acts/"
+          }
+        ]
+      },
+      {
+        "country": "Germany",
+        "m": null,
+        "w": 1977,
+        "note": "West Germany’s marriage-law reform took effect in July 1977 and removed the legally prescribed division of roles between spouses. East Germany had followed a different family-law path.",
+        "sources": [
+          {
+            "publisher": "Federal Agency for Civic Education (bpb)",
+            "title": "Reform of marriage and family law",
+            "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/576893/1976-bundestag-reformiert-das-ehe-und-familienrecht/"
+          }
+        ]
+      },
+      {
+        "country": "Switzerland",
+        "m": null,
+        "w": 1988,
+        "note": "The new marriage law replaced the husband’s status as head of the family with an equal partnership. Spouses became jointly responsible for family and children.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Commission for Women’s Issues",
+            "title": "Women’s rights in Switzerland",
+            "url": "https://www.ekf.admin.ch/de/frauenrechte"
+          }
+        ]
+      }
+    ],
+    "methodNote": "These dates mark different reforms to property, legal capacity and marriage roles. They do not mark the beginning of women’s legal personhood or complete equality."
+  },
+  {
+    "id": "voting",
+    "title": "Voting Rights",
+    "subtitle": "Selected national milestones",
+    "explanation": "Voting rights expanded in stages; racial, colonial and local exclusions often remained.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "m": 1918,
+        "w": 1928,
+        "note": "The 1918 Act enfranchised virtually all men aged 21 and over, but only women aged 30 and over who met property qualifications. The 1928 Equal Franchise Act gave women the same voting terms as men, including the voting age of 21.",
+        "sources": [
+          {
+            "publisher": "UK Parliament",
+            "title": "Women get the vote",
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/overview/thevote/"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "m": 1848,
+        "w": 1944,
+        "note": "The Second Republic established broad male suffrage in 1848. The ordinance of 21 April 1944 granted women voting and electoral eligibility on the same terms as men; women first voted under it in the 1945 municipal elections.",
+        "sources": [
+          {
+            "publisher": "French Ministry of the Interior",
+            "title": "The history of voting rights in France",
+            "url": "https://www.elections.interieur.gouv.fr/comprendre-elections/pourquoi-je-vote/limportance-du-droit-de-vote"
+          }
+        ]
+      },
+      {
+        "country": "USA",
+        "m": 1870,
+        "w": 1920,
+        "note": "The Fifteenth Amendment (1870) prohibited racial exclusions from voting; the Nineteenth (1920) prohibited exclusions based on sex. Neither secured access for everyone: discriminatory state rules continued to disenfranchise many Black women and men.",
+        "sources": [
+          {
+            "publisher": "U.S. National Archives",
+            "title": "Voting Rights: constitutional amendments and enforcement",
+            "url": "https://www.archives.gov/news/topics/voting-rights"
+          },
+          {
+            "publisher": "U.S. National Park Service",
+            "title": "Rekindling Civil Rights, 1900–1941",
+            "url": "https://www.nps.gov/subjects/civilrights/rekindlingcivilrights.htm"
+          }
+        ]
+      },
+      {
+        "country": "Germany",
+        "m": 1871,
+        "w": 1918,
+        "note": "The 1871 imperial constitution retained Reichstag voting rights for eligible German men aged 25 and over, with exclusions. The November 1918 electoral law enfranchised German women and men from age 20; women first voted nationally in January 1919.",
+        "sources": [
+          {
+            "publisher": "German Bundestag",
+            "title": "30 November 1918: the electoral law introduces women's suffrage",
+            "url": "https://www.bundestag.de/dokumente/textarchiv/1918-11-30-frauenwahlrecht-580156"
+          }
+        ]
+      },
+      {
+        "country": "Switzerland",
+        "m": 1848,
+        "w": 1971,
+        "note": "Most Swiss men gained voting rights with the federal state in 1848; women gained federal voting rights in 1971. Cantonal rights followed a separate path: Appenzell Innerrhoden required a Federal Supreme Court ruling in 1990.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Statistical Office",
+            "title": "The introduction of women's suffrage",
+            "url": "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue211721022100-05/package"
+          },
+          {
+            "publisher": "Swiss Democracy Foundation / Swiss FDFA",
+            "title": "Swiss Democracy Passport: the late introduction of female suffrage",
+            "url": "https://www.eda.admin.ch/dam/de/sd-web/IZNezN3rJir0/20210915-SwissDemocracyPassport_EN_2021Edition.pdf#page=7"
+          }
+        ]
+      }
+    ],
+    "methodNote": "These dates mark specific expansions of voting rights, not universal access. Age, citizenship, racial discrimination and local restrictions shaped who could actually vote."
+  },
+  {
+    "id": "finance",
+    "title": "Economic Autonomy",
+    "subtitle": "Property, banking & credit",
+    "explanation": "Rights to manage money and obtain credit changed under different laws in each country.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "m": null,
+        "w": 1975,
+        "note": "The Sex Discrimination Act 1975 prohibited sex discrimination in services including banking, loans and credit. Its territorial scope was Great Britain, rather than the whole United Kingdom.",
+        "sources": [
+          {
+            "publisher": "UK legislation",
+            "title": "Sex Discrimination Act 1975, sections 29 and 36",
+            "url": "https://www.legislation.gov.uk/ukpga/1975/65/pdfs/ukpga_19750065_en.pdf"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "m": null,
+        "w": 1965,
+        "note": "The 1965 reform allowed married women to open bank accounts and pursue paid work without their husband’s permission. This milestone concerns married women’s independent financial decisions.",
+        "sources": [
+          {
+            "publisher": "Assemblée nationale",
+            "title": "Report on equality between women and men",
+            "url": "https://www.assemblee-nationale.fr/14/rapports/r1663.asp"
+          }
+        ]
+      },
+      {
+        "country": "USA",
+        "m": null,
+        "w": 1974,
+        "note": "The federal Equal Credit Opportunity Act prohibited credit discrimination on the basis of sex or marital status. This was a credit-access reform, rather than a first nationwide right to hold a deposit account.",
+        "sources": [
+          {
+            "publisher": "Consumer Financial Protection Bureau",
+            "title": "Credit discrimination is illegal",
+            "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/credit-discrimination-is-illegal/"
+          }
+        ]
+      },
+      {
+        "country": "Germany",
+        "m": null,
+        "w": 1958,
+        "note": "In West Germany, the Equal Rights Act gave married women control over their own property from July 1958. Restrictions linking wives’ paid work to household and family duties remained.",
+        "sources": [
+          {
+            "publisher": "German Federal Archives",
+            "title": "The Equal Rights Act takes effect",
+            "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/inkrafttreten-des-gleichberechtigungsgesetzes/"
+          }
+        ]
+      },
+      {
+        "country": "Switzerland",
+        "m": null,
+        "w": 1988,
+        "note": "The 1988 marriage reform allowed married women to control their earnings and bank accounts independently of their husband’s consent.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Commission for Women’s Issues",
+            "title": "Women’s rights in Switzerland",
+            "url": "https://www.ekf.admin.ch/de/frauenrechte"
+          }
+        ]
+      }
+    ],
+    "methodNote": "These milestones concern different barriers: managing property, banking independently, or credit discrimination. They are not universal dates for women’s first bank accounts."
+  },
+  {
+    "id": "marital",
+    "title": "Marital Rape Laws",
+    "subtitle": "Selected criminal-law milestones",
+    "explanation": "Recognition developed through court judgments and legislation, with different limits and enforcement.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "m": null,
+        "w": 1991,
+        "note": "In R v R (1991), the House of Lords rejected the marital-rape exemption in the law of England and Wales. This court decision is not a single milestone for every UK jurisdiction.",
+        "sources": [
+          {
+            "publisher": "UK Parliament · Hansard",
+            "title": "Rape within marriage: parliamentary answer, 14 May 1992",
+            "url": "https://hansard.parliament.uk/commons/1992-05-14/debates/74ff65be-1fb7-42db-9964-1c43c91bfcee/RapeWithinMarriage"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "m": null,
+        "w": 1990,
+        "note": "On 5 September 1990, the Cour de cassation recognized that rape could occur between spouses. The date marks a court ruling.",
+        "sources": [
+          {
+            "publisher": "Haut Conseil à l’Égalité",
+            "title": "1990: recognition of rape between spouses",
+            "url": "https://haut-conseil-egalite.gouv.fr/1990"
+          }
+        ]
+      },
+      {
+        "country": "USA",
+        "m": null,
+        "w": 1993,
+        "note": "By 1993, every U.S. state criminalized at least some marital rape. A 2006 research review still documented spousal exemptions in many states, so this date does not mean uniform protection.",
+        "sources": [
+          {
+            "publisher": "Office of Justice Programs · NCJRS",
+            "title": "Marital Rape: New Research and Directions (2006)",
+            "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/marital-rape-new-research-and-directions"
+          }
+        ]
+      },
+      {
+        "country": "Germany",
+        "m": null,
+        "w": 1997,
+        "note": "The July 1997 reform removed the restriction of rape to acts outside marriage from the Criminal Code. Previously, assaults within marriage could be prosecuted under other offences, but not as rape.",
+        "sources": [
+          {
+            "publisher": "German Bundestag · Research Services",
+            "title": "Marital rape: criminal-law comparison (2008)",
+            "url": "https://www.bundestag.de/resource/blob/407124/6893b73fe226537fa85e9ccce444dc95/wd-7-307-07-pdf-data.pdf"
+          }
+        ]
+      },
+      {
+        "country": "Switzerland",
+        "m": null,
+        "w": 1992,
+        "note": "Marital rape became a criminal offence in 1992. Prosecution without a victim’s complaint followed in 2004.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Commission for Women’s Issues",
+            "title": "Women’s rights in Switzerland",
+            "url": "https://www.ekf.admin.ch/de/frauenrechte"
+          }
+        ]
+      }
+    ],
+    "methodNote": "Recognition developed through court decisions and legislation. These dates do not imply identical definitions, penalties or enforcement across jurisdictions."
+  },
+  {
+    "id": "pay",
+    "title": "Equal Pay Protections",
+    "subtitle": "Legal milestones",
+    "explanation": "These dates mark legal protections. The scope and enforcement of each protection differ.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "m": null,
+        "w": 1970,
+        "note": "The Equal Pay Act received Royal Assent in 1970 and came into force in December 1975. It established equal pay for the same or broadly similar work; protection for work of equal value was expanded later.",
+        "sources": [
+          {
+            "publisher": "UK Parliament",
+            "title": "Equal Pay Act 1970: the original Act",
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/collections/equal-pay/equal-pay-act-1970/equal-pay-act-1970-page-1/"
+          },
+          {
+            "publisher": "House of Commons Library",
+            "title": "50 years of the Equal Pay Act",
+            "url": "https://commonslibrary.parliament.uk/50-years-of-the-equal-pay-act/"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "m": null,
+        "w": 1972,
+        "note": "The law of 22 December 1972 required equal remuneration for women and men doing work of equal value. It applied to employers in both the private and public sectors.",
+        "sources": [
+          {
+            "publisher": "France's High Council for Equality",
+            "title": "Law of 22 December 1972 on equal remuneration",
+            "url": "https://www.haut-conseil-egalite.gouv.fr/loi-ndeg72-1143-du-22-decembre-1972-relative-legalite-de-remuneration-entre-les-hommes-et-les-femmes-0"
+          }
+        ]
+      },
+      {
+        "country": "USA",
+        "m": null,
+        "w": 1963,
+        "note": "The Equal Pay Act of 1963 prohibited sex-based wage differences for covered employees performing equal work in the same establishment. The comparison concerns skill, effort, responsibility and working conditions, with specified exceptions such as seniority or merit systems.",
+        "sources": [
+          {
+            "publisher": "U.S. Equal Employment Opportunity Commission",
+            "title": "Equal Pay Act of 1963: original text",
+            "url": "https://www.eeoc.gov/history/equal-pay-act-1963"
+          }
+        ]
+      },
+      {
+        "country": "Germany",
+        "m": null,
+        "w": 1980,
+        "note": "West Germany added an explicit equal-pay provision to section 612(3) of its Civil Code in 1980. This clarified protection for equal or equivalent work; constitutional protections and a landmark 1955 labour-court ruling preceded it.",
+        "sources": [
+          {
+            "publisher": "German Bundestag",
+            "title": "Government response on equal pay, 14 September 2007, question 53",
+            "url": "https://dserver.bundestag.de/btd/16/063/1606368.pdf#page=58"
+          }
+        ]
+      },
+      {
+        "country": "Switzerland",
+        "m": null,
+        "w": 1981,
+        "note": "The Federal Constitution gained a guarantee of equal pay for work of equal value in 1981. The Gender Equality Act, in force from July 1996, subsequently strengthened workplace protection and its enforcement.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Office for Gender Equality",
+            "title": "Federal Constitution and Gender Equality Act",
+            "url": "https://www.ebg.admin.ch/en/federal-constitution-and-gender-equality-act"
+          }
+        ]
+      }
+    ],
+    "methodNote": "These dates mark legal protections against unequal pay, not the achievement of equal earnings. The scope and enforcement of each protection differ; there is no comparable male start date."
+  },
+  {
+    "id": "leadership",
+    "title": "Political Leadership",
+    "subtitle": "First women in selected executive offices",
+    "explanation": "These milestones cover different offices, from prime ministers to Switzerland’s rotating presidency.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "w": 1979,
+        "note": "Margaret Thatcher became the UK's first woman prime minister in 1979. This marks leadership of the government, not the monarchy or the office of head of state.",
+        "sources": [
+          {
+            "publisher": "UK Government",
+            "title": "History of Baroness Thatcher",
+            "url": "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher"
+          },
+          {
+            "publisher": "UK Parliament",
+            "title": "UK Parliament and Monarchy Timeline",
+            "url": "https://assets-learning.parliament.uk/uploads/2022/06/UK-Parliament-and-Monarchy-Timeline_PRINT.pdf"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "France",
+        "w": 1991,
+        "note": "Édith Cresson became France's first woman prime minister on 15 May 1991. She headed the government; the presidency was a separate office.",
+        "sources": [
+          {
+            "publisher": "French Government",
+            "title": "Édith Cresson — Former Prime Ministers of the Fifth Republic",
+            "url": "https://www.info.gouv.fr/les-anciens-premiers-et-premieres-ministres-de-la-ve-republique/edith-cresson"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "USA",
+        "w": null,
+        "note": "No woman had held the office of U.S. president by the end of 2025. This refers to the presidency, not the vice presidency or a temporary transfer of presidential powers.",
+        "sources": [
+          {
+            "publisher": "U.S. National Archives",
+            "title": "US Presidents in the Census Records — complete presidential chronology",
+            "url": "https://www.archives.gov/research/census/presidents"
+          },
+          {
+            "publisher": "USAGov",
+            "title": "Presidents, vice presidents, and first ladies",
+            "url": "https://www.usa.gov/presidents"
+          }
+        ],
+        "m": null,
+        "wLabel": "None by 2025"
+      },
+      {
+        "country": "Germany",
+        "w": 2005,
+        "note": "Angela Merkel became the first woman federal chancellor in 2005. The chancellor leads the government; Germany's federal presidency is a separate office.",
+        "sources": [
+          {
+            "publisher": "German Federal Government",
+            "title": "Gender equality, 2005 — first woman Federal Chancellor",
+            "url": "https://www.bundesregierung.de/breg-en/service/archive/media-center/08-gender-equality-2005-1570320"
+          },
+          {
+            "publisher": "German Federal Government",
+            "title": "The Federal Chancellor and the Chancellery",
+            "url": "https://www.publikationen-bundesregierung.de/resource/blob/2277604/2275626/dcfd532adcb65978e946be9b914a9e59/bundeskanzler-bundeskanzleramt-englisch-30-04-2024-download-bpa-data.pdf"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "Switzerland",
+        "w": 1999,
+        "note": "Ruth Dreifuss served as the first woman president of the Swiss Confederation in 1999. This is a one-year chairmanship among equals: the Federal Council collectively performs the role of head of state.",
+        "sources": [
+          {
+            "publisher": "Swiss Federal Council",
+            "title": "History of the Federal Presidency",
+            "url": "https://www.admin.ch/en/federal-presidency-history"
+          },
+          {
+            "publisher": "Swiss Federal Council",
+            "title": "Role of the President of the Swiss Confederation",
+            "url": "https://www.admin.ch/en/federal-presidency-role"
+          }
+        ],
+        "m": null
+      }
+    ],
+    "methodNote": "These milestones name the office held: prime minister, federal chancellor, U.S. president or Swiss federal president. Their powers and selection processes differ; the dates do not measure an equivalent office or a universal right to leadership."
+  },
+  {
+    "id": "education",
+    "title": "University Access",
+    "subtitle": "Admission & degree eligibility",
+    "explanation": "Access opened institution by institution, with different rules for admission and degrees.",
+    "rows": [
+      {
+        "country": "United Kingdom",
+        "w": 1878,
+        "note": "The University of London opened full degree programmes to women in 1878. This is a London milestone; other British universities followed different timetables.",
+        "sources": [
+          {
+            "publisher": "University of London",
+            "title": "History of the University of London — 1878 degree access",
+            "url": "https://www.london.ac.uk/about/history"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "France",
+        "w": 1868,
+        "note": "Madeleine Brès and three other women entered the Paris Faculty of Medicine in 1868. This marks admission to that faculty, not a nationwide opening of every university; Brès earned her medical doctorate in 1875.",
+        "sources": [
+          {
+            "publisher": "French National Academy of Medicine Library",
+            "title": "Portraits de femmes – I: Madeleine Brès",
+            "url": "https://bibliotheque.academie-medecine.fr/portraits-de-femmes-1/"
+          },
+          {
+            "publisher": "City of Paris",
+            "title": "Madeleine Brès",
+            "url": "https://www.paris.fr/pages/madeleine-bres-31674"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "USA",
+        "w": 1833,
+        "note": "Oberlin admitted women from its opening in 1833, initially to a separate diploma course. Women entered its bachelor's degree programme in 1837; the first three graduated in 1841.",
+        "sources": [
+          {
+            "publisher": "Oberlin College and Conservatory",
+            "title": "Oberlin History",
+            "url": "https://www.oberlin.edu/about-oberlin/oberlin-history"
+          },
+          {
+            "publisher": "Oberlin College Archives",
+            "title": "Beyond Coeducation: Oberlin College and Women's History",
+            "url": "https://www2.oberlin.edu/external/EOG/womenshist/women.html"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "Germany",
+        "w": 1900,
+        "note": "Baden allowed women to enroll as regular university students in 1900, opening Heidelberg and Freiburg. This was a state-level change; earlier women elsewhere sometimes audited courses or earned degrees by exceptional permission.",
+        "sources": [
+          {
+            "publisher": "Heidelberg University",
+            "title": "125 Years of Women Studying at Universität Heidelberg",
+            "url": "https://www.uni-heidelberg.de/en/newsroom/125-years-of-women-studying-at-universitat-heidelberg"
+          },
+          {
+            "publisher": "Heidelberg University",
+            "title": "Vor allem war es die Lust am Lernen, am Wissen — the first women students",
+            "url": "https://www.uni-heidelberg.de/de/universitaet/heidelberger-profile/historische-portraets/vor-allem-war-es-die-lust-am-lernen-am-wissen"
+          }
+        ],
+        "m": null
+      },
+      {
+        "country": "Switzerland",
+        "w": 1867,
+        "note": "Nadezhda Suslova matriculated at the University of Zurich's Faculty of Medicine in 1867 and received her doctorate that year. This records an institutional milestone, not a uniform national admission rule.",
+        "sources": [
+          {
+            "publisher": "University of Zurich",
+            "title": "Honoring a Pioneer — Nadezhda Suslova",
+            "url": "https://www.news.uzh.ch/en/articles/2017/Nadeschda-Suslowa.html"
+          },
+          {
+            "publisher": "University of Zurich",
+            "title": "History of the University of Zurich — 1867",
+            "url": "https://www.uzh.ch/de/explore/portrait/history.html"
+          }
+        ],
+        "m": null
+      }
+    ],
+    "methodNote": "University access opened institution by institution, and admission did not always include the right to a degree. These dated examples identify the institution and scope; they are not dates when every woman gained equal access throughout a country."
+  }
+]

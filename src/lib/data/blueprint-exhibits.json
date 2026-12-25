@@ -1,0 +1,175 @@
+[
+  {
+    "id": "a",
+    "title": "Crash Test Dummy",
+    "subtitle": "Safety testing starts with the body chosen to represent us.",
+    "annotations": [
+      {
+        "title": "A male-derived starting point",
+        "text": "The Hybrid III small-female dummy was developed primarily from scaled male data. NHTSA identifies this as the historical basis of the older model used in frontal crash testing.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "A more representative body",
+        "text": "The newer THOR-05F uses more female data to model body shape and crash response. NHTSA’s 2025 overview describes three times as many sensors as the older small-female dummy.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Risk needs context",
+        "text": "A 2021 IIHS study of belted drivers in U.S. frontal crashes (1998–2015) found higher female odds of moderate or worse injuries, especially to limbs. Vehicle and crash differences explained much of the wider gap.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "THOR-05F: advancing safety for small female occupants (2025)",
+        "publisher": "NHTSA",
+        "url": "https://static.nhtsa.gov/nhtsa/downloads/THOR-05F/Handouts/THOR-5TH-_Overview.pdf"
+      },
+      {
+        "id": 2,
+        "title": "Injury risks and crashworthiness benefits for females and males (2021)",
+        "publisher": "IIHS · Traffic Injury Prevention",
+        "url": "https://www.iihs.org/research-areas/bibliography/ref/2219"
+      }
+    ]
+  },
+  {
+    "id": "b",
+    "title": "The Doctor’s Office",
+    "subtitle": "The people included in research shape the care that follows.",
+    "annotations": [
+      {
+        "title": "Who enters the study",
+        "text": "A 1977 FDA policy recommended excluding women who could become pregnant from early drug trials. In 1993, U.S. law required women’s inclusion in NIH-funded clinical research, strengthening an earlier policy.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "One dose, different effects",
+        "text": "In 2013, FDA required lower recommended bedtime zolpidem doses for women after evidence showed slower drug clearance and greater risk of impairment the next morning. The change made sex differences explicit in drug labeling.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "title": "Recognize the full picture",
+        "text": "Chest pain is the most common heart-attack symptom in both women and men. Women are more likely to report additional symptoms, including nausea and breathlessness; the American Heart Association emphasizes this fuller pattern.",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Women’s participation in clinical research",
+        "publisher": "NIH Office of Research on Women’s Health",
+        "url": "https://orwh.od.nih.gov/toolkit/recruitment/history"
+      },
+      {
+        "id": 2,
+        "title": "Zolpidem safety announcement, 2013",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/media/84992/download"
+      },
+      {
+        "id": 3,
+        "title": "Symptoms of cardiovascular disease, 2022",
+        "publisher": "American Heart Association",
+        "url": "https://newsroom.heart.org/news/report-outlines-most-common-symptoms-of-6-cardiovascular-diseases"
+      }
+    ]
+  },
+  {
+    "id": "c",
+    "title": "The PPE Kit",
+    "subtitle": "Protection depends on the body inside the equipment.",
+    "annotations": [
+      {
+        "title": "Fit beyond the label",
+        "text": "NIOSH identifies facial dimensions, chest circumference and foot shape as design inputs for PPE. Sizes need to reflect the workers using them, including women and smaller-framed workers.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "A measured fit gap",
+        "text": "In a 2021 study of 1,443 healthcare workers at one UK facility, women needed a median of two respirator fit tests to find a fit; men needed one.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "title": "Test the actual seal",
+        "text": "NIOSH notes that respirator sizing differs between models. A fit test checks the seal on the individual wearer; selecting by a size label alone cannot establish effective protection.",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "PPE fit in the construction sector (2023)",
+        "publisher": "CDC / NIOSH",
+        "url": "https://www.cdc.gov/niosh/bulletin/2023/ppe-fit-construction.html"
+      },
+      {
+        "id": 2,
+        "title": "Respirator fit among 1,443 UK healthcare workers (2021)",
+        "publisher": "Carvalho et al. · BMJ Open",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34016664/"
+      },
+      {
+        "id": 3,
+        "title": "Respirator fit testing (2025)",
+        "publisher": "CDC / NIOSH",
+        "url": "https://www.cdc.gov/niosh/ppe/respirators/fit-testing.html"
+      }
+    ]
+  },
+  {
+    "id": "d",
+    "title": "The Smartphone",
+    "subtitle": "A device’s dimensions and its software both shape who can use it comfortably.",
+    "annotations": [
+      {
+        "title": "Reach is not universal",
+        "text": "A 2015 study of 24 adults found that smaller hands covered less of the larger phone’s screen with one thumb. The same relationship was not significant on the smaller phone tested.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Whose voice is recognized",
+        "text": "A 2017 study of 80 English speakers found YouTube’s automatic captions less accurate for women in its sample, with differences across dialects. It demonstrates why speech systems need testing across varied speakers.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Hand size and thumb coverage, 2015",
+        "publisher": "Xiong & Muraki · Japan Ergonomics Society",
+        "url": "https://doi.org/10.5100/jje.51.S116"
+      },
+      {
+        "id": 2,
+        "title": "Gender and dialect bias in captions, 2017",
+        "publisher": "Rachael Tatman · Association for Computational Linguistics",
+        "url": "https://aclanthology.org/W17-1606/"
+      }
+    ]
+  }
+]

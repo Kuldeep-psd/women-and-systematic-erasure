@@ -1,91 +1,67 @@
-<!-- PioneerCard.svelte -->
 <script>
   import { createEventDispatcher } from 'svelte';
+  import PixelPortrait from './PixelPortrait.svelte';
 
   export let pioneer;
+  export let selected = false;
+  export let compact = false;
   const dispatch = createEventDispatcher();
-
-  function handleClick() {
-    dispatch('cardClick', pioneer);
-  }
 </script>
 
-<div 
-  class="card" 
-  on:click={handleClick} 
-  role="button" 
-  tabindex="0" 
-  on:keydown={(e) => e.key === 'Enter' && handleClick()}
+<button
+  type="button"
+  class="card"
+  class:selected
+  aria-label="Read about {pioneer.name}, {pioneer.field}"
+  aria-pressed={selected}
+  aria-controls={compact ? undefined : 'gallery-detail'}
+  aria-haspopup={compact ? 'dialog' : undefined}
+  on:click={() => dispatch('cardClick', pioneer)}
 >
-  <img 
-    class="card-image" 
-    src={pioneer.imageUrl} 
-    alt={pioneer.name} 
-    on:error={(e) => e.target.src='https://placehold.co/400/CCCCCC/FFFFFF?text=Error'}
-  />
-  <div class="overlay">
-    <div class="text-content">
-      <h3>{pioneer.name}</h3>
-      <p>{pioneer.field}</p>
-    </div>
-  </div>
-</div>
+  <span class="portrait-frame">
+    <PixelPortrait portrait={pioneer.portrait} name={pioneer.name} decorative />
+  </span>
+  <span class="caption" aria-hidden="true">
+    <span class="name">{pioneer.name}</span>
+    <span class="field">{pioneer.field}</span>
+  </span>
+</button>
 
 <style>
   .card {
-    position: relative;
-    cursor: pointer;
-    overflow: hidden;
-    aspect-ratio: 4 / 5; 
-    transition: transform 0.3s ease;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  }
-
-  .card:hover, .card:focus-within {
-    transform: scale(1.05);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-  }
-
-  .card-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.3s ease;
-  }
-
-  .overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.6);
-    color: white;
-    
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 1rem;
-
-    opacity: 0;
-    transition: opacity 0.3s ease;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--archive-ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    scroll-margin-block: 2rem;
+    transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
   }
-
-  .card:hover .overlay, .card:focus-within .overlay {
-    opacity: 1;
+  .portrait-frame { position: relative; display: block; width: 100%; }
+  .caption { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.75rem 0.2rem 0.45rem; }
+  .name { font-family: 'lores-22-serif', Georgia, serif; font-weight: 400; font-size: 1.35rem; line-height: 1.15; }
+  .field { color: var(--archive-muted); font-size: 0.73rem; line-height: 1.5; }
+  .selected {
+    border-color: rgba(255, 255, 255, 0.85);
+    background: linear-gradient(140deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.18));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px rgba(151, 69, 87, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
   }
-
-  .card:hover .card-image {
-      transform: scale(1);
+  @media (hover: hover) {
+    .card:hover { background: rgba(255, 255, 255, 0.35); border-color: var(--archive-glass-border); }
+    .card.selected:hover { border-color: rgba(255, 255, 255, 0.95); background: linear-gradient(140deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.25)); }
   }
-
-  h3 {
-    margin: 0 0 0.5rem 0;
-    font-size: 1.25rem;
-    font-weight: bold;
-  }
-
-  p {
-    margin: 0;
-    font-size: 1rem;
+  @media (max-width: 400px) {
+    .card { padding: 4px; }
+    .name { font-size: 1.2rem; }
   }
 </style>

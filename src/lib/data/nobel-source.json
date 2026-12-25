@@ -1,0 +1,70 @@
+{
+  "title": "Nobel Prize API: awards to laureates, 1901–2020",
+  "url": "https://api.nobelprize.org/2.1/laureates?limit=2000&nobelPrizeYear=1901&yearTo=2020",
+  "publisher": "Nobel Prize Outreach / NobelPrize.org",
+  "retrievedAt": "2026-09-08T20:11:21Z",
+  "countingMethod": "Each award to an individual counts once, including each recipient of a shared prize. Repeat laureates count again for each included award; the series does not count unique people or add fractional prize shares.",
+  "unit": "Cumulative recipient-award records",
+  "exclusions": [
+    "Nobel Peace Prize",
+    "Awards before 1901 or after 2020"
+  ],
+  "includedCategories": [
+    "Chemistry",
+    "Economic Sciences",
+    "Literature",
+    "Physics",
+    "Physiology or Medicine"
+  ],
+  "dateRange": {
+    "start": 1901,
+    "end": 2020
+  },
+  "totals": {
+    "male": 786,
+    "female": 41,
+    "total": 827
+  },
+  "uniquePeople": {
+    "male": 784,
+    "female": 40,
+    "total": 824
+  },
+  "aggregation": "Group included award rows by integer award year and source gender, count each row, and take cumulative sums in ascending year order. Carry totals forward for years without an award, including 1940–1942.",
+  "originalNotebook": {
+    "title": "Women and Systematic Erasure — c2",
+    "url": "https://api.observablehq.com/d/db4326f9ccfbff31@227.js?v=4",
+    "attachmentName": "complete.csv",
+    "attachmentUrl": "https://static.observableusercontent.com/files/a3fe0fb810cdaf2d070d163d73e748ea879680ea9609a953c444077ecbc58da596fc85d325b1324c5fdf44f9b3cc81f209c5ceba72a72f413b0bfff546bd4423",
+    "decodedCsvSha256": "5b6f0c400094982a69fa4f1bcc1ca79784e3080527026d810ed8060eb077b0fe",
+    "awardRows": 950,
+    "actualDateRange": {
+      "start": 1901,
+      "end": 2019
+    },
+    "nonPeaceTotals": {
+      "male": 779,
+      "female": 37,
+      "total": 816
+    },
+    "transform": "Exclude category Peace; count rows by awardYear and gender; accumulate counts by gender. The c2 chart does not deduplicate repeat winners or weight prize portions."
+  },
+  "reconciliation": {
+    "method": "Every original 1901–2019 row matched an official API record on laureate ID, award year, category and gender. No duplicate recipient-award rows were found. The local series preserves these rows and adds the official 2020 records.",
+    "originalRowsMatched": 950,
+    "originalRowMismatches": 0,
+    "added2020NonPeaceAwards": {
+      "male": 7,
+      "female": 4,
+      "total": 11
+    }
+  },
+  "caveats": [
+    "The previous page labeled the chart 1901–2020, but its attached dataset ended in 2019. The local series corrects that missing year using official records.",
+    "The Economics category is the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel; it is retained to match the original chart.",
+    "Gender is the male/female classification supplied in Nobel Prize records, not an independently inferred classification.",
+    "The three repeated non-Peace laureates through 2020 are Marie Curie, John Bardeen and Frederick Sanger. Each of their two included awards is counted.",
+    "This is a fixed historical snapshot through 2020, not a live total of Nobel laureates."
+  ],
+  "apiTermsUrl": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/"
+}

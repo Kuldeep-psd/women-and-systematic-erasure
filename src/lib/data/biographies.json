@@ -1,0 +1,1578 @@
+{
+  "a.": {
+    "name": "A. Lalitha",
+    "lifespan": "1919–1979",
+    "location": "India",
+    "summary": "An electrical engineer who helped open technical education to Indian women and worked on the power infrastructure of a newly independent country.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Lalitha entered the College of Engineering, Guindy, in 1940 while raising a young daughter. After her electrical engineering examinations and practical training, she worked in government engineering before joining Associated Electrical Industries in Calcutta in 1948. Her responsibilities included transmission lines, substation layouts and contracts for electrical equipment. She also contributed to work on generators for the Bhakra Nangal dam, linking her career to India’s expanding power network.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Widely recognized as India’s first woman engineer, Lalitha built her career with substantial support from her family. She attended the first International Conference of Women Engineers and Scientists in New York in 1964 and helped organize Indian participation in its 1967 successor. Contemporary engineering journals recorded her appointments and international connections. Her story documents both the obstacles facing women and the professional networks through which they advanced.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1943",
+        "text": "Completes electrical engineering examinations before the award of her degree.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1948",
+        "text": "Joins Associated Electrical Industries in Calcutta as an engineer.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1964",
+        "text": "Attends the first international conference of women engineers and scientists.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "A. Lalitha: India’s First Female Engineer",
+        "publisher": "Society of Women Engineers",
+        "url": "https://alltogether.swe.org/2017/05/first-indian-woman-engineer/"
+      },
+      {
+        "id": 2,
+        "title": "Recovering women engineers through The Woman Engineer",
+        "publisher": "University of Leeds · Electrifying Women",
+        "url": "https://electrifyingwomen.org/international-conviviality-recovering-women-in-engineering-from-africa-and-asia-in-the-woman-engineer/"
+      }
+    ]
+  },
+  "ada": {
+    "name": "Ada Lovelace",
+    "lifespan": "1815–1852",
+    "location": "United Kingdom",
+    "summary": "A mathematician who explained how a programmable machine could manipulate symbols and music, and published a landmark account of early computing.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "In 1843, Lovelace translated Luigi Menabrea’s description of Charles Babbage’s proposed Analytical Engine and added extensive notes of her own. They included a stepwise scheme for calculating Bernoulli numbers, with repeated operations resembling programming loops. More broadly, she understood that a machine operating on symbols might handle music and other forms of information. The engine remained unbuilt, but her notes articulated possibilities beyond ordinary numerical calculation.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Calling Lovelace the first programmer compresses a complex collaborative history; Oxford’s History of Science Museum qualifies the familiar claim. Her distinctive contribution was explaining the broader potential of programmable computation. Educated privately when women had restricted access to advanced mathematics, she received fuller recognition in the era of electronic computers. Ada Lovelace Day, established in 2009, celebrates the achievements of women in science and technology.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1833",
+        "text": "Meets Charles Babbage through the scientific writer Mary Somerville.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1843",
+        "text": "Publishes her translation and extensive notes on the Analytical Engine.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "2009",
+        "text": "Ada Lovelace Day begins celebrating women’s achievements in science and technology.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Ada Lovelace: mathematician and computer pioneer",
+        "publisher": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764"
+      },
+      {
+        "id": 2,
+        "title": "Imagining AI: Babbage and Lovelace",
+        "publisher": "University of Oxford · History of Science Museum",
+        "url": "https://www.hsm.ox.ac.uk/imagining-ai"
+      }
+    ]
+  },
+  "alice": {
+    "name": "Alice Ball",
+    "lifespan": "1892–1916",
+    "location": "United States · Hawaiʻi",
+    "summary": "A chemist who transformed chaulmoogra oil into an injectable treatment for Hansen’s disease, bringing relief to patients before effective antibiotics were available.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "At the College of Hawaiʻi, Ball investigated the chemistry of chaulmoogra oil with physician Harry Hollmann. The oil was difficult to administer and poorly tolerated. Ball developed a process for preparing ethyl esters from its fatty acids, producing a form suitable for injection. Her work offered an important treatment for Hansen’s disease, then commonly called leprosy. In 1915 she also became the college’s first woman and first Black master’s graduate.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Ball died at twenty-four, before she could establish a long research career. Others continued the work without initially crediting her, but Hollmann explicitly acknowledged her method in a 1922 publication. That record helped later historians recover her contribution. The University of Hawaiʻi awarded her its Medal of Distinction in 2007, and the American Chemical Society designated the Ball Method a National Historic Chemical Landmark in 2026.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1915",
+        "text": "Earns her master’s degree and develops the injectable chaulmoogra treatment.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1922",
+        "text": "Harry Hollmann credits her chemical method in a published paper.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "2026",
+        "text": "The Ball Method becomes a National Historic Chemical Landmark.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Alice Ball and the discovery of the Ball Method",
+        "publisher": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/alice-ball.html"
+      },
+      {
+        "id": 2,
+        "title": "Alice Ball’s scientific contribution and continuing recognition",
+        "publisher": "University of Hawaiʻi",
+        "url": "https://www.hawaii.edu/news/2024/02/29/alice-ball-celebrated-2024/"
+      }
+    ]
+  },
+  "alice1": {
+    "name": "Alice Guy-Blaché",
+    "lifespan": "1873–1968",
+    "location": "France · United States",
+    "summary": "A pioneering filmmaker and studio leader who explored narrative, synchronized sound and special effects while helping establish cinema as a storytelling medium.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Guy-Blaché moved from secretarial work at Gaumont into directing at the beginning of cinema. She became a production leader, making stories across comedy, fantasy and drama, and experimented with synchronized sound, hand coloring and double exposure. In 1910 she established Solax in the United States. Its films included A Fool and His Money, a 1912 production believed to be the earliest surviving film with an entirely Black cast.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "After her final film in 1920, Guy-Blaché struggled to restart her career in France. She later sought missing prints and challenged histories that omitted her or assigned films to others. Her memoir appeared after her death. Archival research, restorations and screenings have since returned many surviving works to audiences. The gaps in her filmography also reveal how lost films and inaccurate credits can distort the history of a medium.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1896",
+        "text": "Begins directing films during cinema’s first years as a public medium.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1910",
+        "text": "Establishes the Solax Company and leads its American film production.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1920",
+        "text": "Directs her final film before attempting to resume work in France.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Alice Guy Blaché: AFI Catalog Spotlight",
+        "publisher": "American Film Institute",
+        "url": "https://www.afi.com/news/alice-guy-blache-afi-catalog-spotlight/"
+      },
+      {
+        "id": 2,
+        "title": "Out of oblivion: Alice Guy-Blaché",
+        "publisher": "British Film Institute · Sight and Sound",
+        "url": "https://www.bfi.org.uk/sight-and-sound/features/out-oblivion-alice-guy-blache"
+      }
+    ]
+  },
+  "amrita": {
+    "name": "Amrita Sher-Gil",
+    "lifespan": "1913–1941",
+    "location": "Hungary · India",
+    "summary": "A modernist painter who brought European training into dialogue with Indian painting traditions, giving everyday lives and women’s experiences a commanding visual presence.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Born in Budapest to a Hungarian mother and Sikh father, Sher-Gil trained in Paris before returning to India in 1934. Her paintings brought together lessons from European modernism and sustained study of Indian art, including the murals at Ajanta and miniature painting. Works such as Group of Three Girls and her paintings of villagers use carefully structured figures and expressive color. She developed this distinctive approach before her death at twenty-eight.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Sher-Gil received recognition during her lifetime, including the Bombay Art Society’s gold medal for Group of Three Girls in 1937. She now occupies a central place in histories of modern Indian art, with a substantial body of work preserved by the National Gallery of Modern Art. Her inclusion in Tate’s Six Indian Painters exhibition in 1982 also demonstrates an international exhibition history that predates more recent rediscoveries of her work.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1929",
+        "text": "Begins formal study at the École des Beaux-Arts in Paris.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1934",
+        "text": "Returns to India to pursue a new direction in her painting.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1937",
+        "text": "Group of Three Girls receives the Bombay Art Society’s gold medal.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "An Unfinished Journey: Amrita Sher-Gil",
+        "publisher": "National Gallery of Modern Art, India",
+        "url": "https://www.ngmaindia.gov.in/virtual-tour-of-amrita-sher-gil.asp"
+      },
+      {
+        "id": 2,
+        "title": "Six Indian Painters, 1982: exhibition archive",
+        "publisher": "Tate Archive",
+        "url": "https://archive.tate.org.uk/Record.aspx?id=TG+92%2F409&src=CalmView.Catalog"
+      }
+    ]
+  },
+  "anna": {
+    "name": "Anna Atkins",
+    "lifespan": "1799–1871",
+    "location": "United Kingdom",
+    "summary": "A botanist and photographer who used cyanotypes to document seaweed, creating the first book printed and illustrated with photographic images in history.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Beginning in 1843, Atkins published Photographs of British Algae in installments, placing specimens directly on sensitized paper and exposing them to sunlight. The cyanotype process produced pale silhouettes on a blue ground without a camera. Her handwritten labels followed botanical naming conventions, while the arrangements preserved delicate details difficult to convey in words alone. The project combined collecting, classification and an inventive use of a newly developed photographic process.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Atkins worked within scientific networks, exchanging specimens and benefiting from her father’s connections; she was not an isolated amateur. Yet professional scientific opportunities remained restricted for women in her era. Her albums established a new role for photography in scientific publishing, and surviving copies are preserved by major museums. In 1865 she donated her herbarium to the British Museum, leaving botanical specimens as well as images for future study.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1843",
+        "text": "Begins publishing Photographs of British Algae as handmade cyanotype installments.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1853",
+        "text": "Completes the three-volume publication after a decade of photographic work.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1865",
+        "text": "Donates her herbarium of British plants to the British Museum.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Photographs of British Algae: Cyanotype Impressions, 1843–53",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/286656"
+      },
+      {
+        "id": 2,
+        "title": "Anna Atkins’s cyanotypes: the first book of photographs",
+        "publisher": "Natural History Museum, London",
+        "url": "https://www.nhm.ac.uk/discover/anna-atkins-cyanotypes-the-first-book-of-photographs.html"
+      }
+    ]
+  },
+  "artemisia": {
+    "name": "Artemisia Gentileschi",
+    "lifespan": "1593–1654 or later",
+    "location": "Italian states · England",
+    "summary": "A Baroque painter whose dramatic biblical and historical scenes established an independent career serving major patrons across several European artistic centers.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Trained in her father Orazio’s workshop, Gentileschi developed a forceful approach to large biblical and historical subjects. Her earliest signed and dated painting, Susanna and the Elders, was made in 1610. She subsequently worked in Florence, Rome, Venice, Naples and London, attracting powerful patrons. In Naples she directed a successful workshop. Her pictures combine the dramatic lighting associated with Caravaggio with her own interpretations of female protagonists.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Gentileschi achieved considerable professional success during her lifetime and entered Florence’s Academy of the Arts of Drawing in 1616. Later accounts often reduced her work to the sexual assault she survived and the ensuing trial. Modern scholarship has widened that focus to her ambition, artistic decisions, business relationships and substantial output. Her precise death date remains uncertain: the National Gallery records documentary evidence that she was still alive in August 1654.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1610",
+        "text": "Signs and dates Susanna and the Elders, her earliest documented painting.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1616",
+        "text": "Becomes a member of Florence’s Academy of the Arts of Drawing.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1630",
+        "text": "Settles in Naples, where she establishes and runs a successful workshop.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Artemisia Gentileschi: artist biography",
+        "publisher": "The National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/artists/artemisia-gentileschi"
+      },
+      {
+        "id": 2,
+        "title": "Artemisia Gentileschi: independent success and artistic identity",
+        "publisher": "The National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/artemisia-gentileschi"
+      }
+    ]
+  },
+  "b.": {
+    "name": "B. Prabha",
+    "lifespan": "1933–2001",
+    "location": "India",
+    "summary": "A painter known for elongated figures of rural women, whose work explored their daily lives through expressive form, restrained palettes and sustained attention.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Prabha studied in Nagpur before completing her diploma at Bombay’s Sir J. J. School of Art in 1955. Her practice moved from early abstraction toward figurative painting, with oil becoming her favored medium. Rural women and their circumstances became recurring subjects, alongside landscapes. Her influences included Amrita Sher-Gil, European modernists and Indian painters. She brought these varied interests into an unmistakable visual language centered on the human figure.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Prabha entered professional art when relatively few Indian women pursued it as a career. Her exhibition record, however, shows sustained recognition: she won first prize at the Bombay State Art Exhibition in 1958 and held several solo shows at Kumar Gallery. Her work also appeared in a traveling exhibition in Australia in 1965. These records place her within the development of modern Indian art, alongside the women whose experiences she painted.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1955",
+        "text": "Completes her diploma at Sir J. J. School of Art, Bombay.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1958",
+        "text": "Wins first prize at the Bombay State Art Exhibition.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1965",
+        "text": "Participates in a traveling exhibition of contemporary Indian art in Australia.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "B. Prabha: life, influences and artistic practice",
+        "publisher": "DAG",
+        "url": "https://dagworld.com/b.prabha.html"
+      },
+      {
+        "id": 2,
+        "title": "B. Prabha: biography and exhibition record",
+        "publisher": "Kumar Gallery",
+        "url": "https://kumargallery.com/artist/b-prabha/"
+      }
+    ]
+  },
+  "barbara": {
+    "name": "Barbara McClintock",
+    "lifespan": "1902–1992",
+    "location": "United States",
+    "summary": "A cytogeneticist who discovered that genetic elements can move within chromosomes, changing how scientists understand heredity and the regulation of genes.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "McClintock studied maize by connecting visible traits, including kernel color, with chromosome behavior under the microscope. At Cold Spring Harbor she found that certain genetic elements could change position and affect the activity of nearby genes. Her 1950 publication and 1951 symposium presentation described these mobile elements. The discovery challenged a fixed picture of the genome and eventually became a foundation for understanding how genetic information can be reorganized.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "McClintock was already a respected cytogeneticist before her account of transposition met skepticism and misunderstanding. She continued research as evidence from other organisms and new molecular methods strengthened the case. Her career included scientific society leadership and major awards, culminating in the unshared 1983 Nobel Prize in Physiology or Medicine. Her history is therefore one of delayed acceptance of a discovery, alongside substantial professional recognition, rather than complete exclusion.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1927",
+        "text": "Receives her doctorate from Cornell after developing expertise in maize chromosomes.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1950",
+        "text": "Publishes research describing the behavior of mutable genetic loci in maize.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1983",
+        "text": "Receives the unshared Nobel Prize for discovering mobile genetic elements.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Barbara McClintock: Nobel Prize facts",
+        "publisher": "Nobel Prize Outreach",
+        "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/"
+      },
+      {
+        "id": 2,
+        "title": "Barbara McClintock: biography and archival collection",
+        "publisher": "Cold Spring Harbor Laboratory",
+        "url": "https://www.cshl.edu/personal-collections/barbara-mcclintock/"
+      }
+    ]
+  },
+  "berthe": {
+    "name": "Berthe Morisot",
+    "lifespan": "1841–1895",
+    "location": "France",
+    "summary": "An experimental painter at the heart of Impressionism, Morisot made domestic life, women's work and fleeting light subjects of ambitious modern art.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Morisot used quick, open brushwork and unexpected compositions to explore modern life. Her paintings move between gardens, balconies and interiors, often showing women reading, dressing, working or caring for children. In The Cradle, painted in 1872, her sister Edma watches over her baby; carefully linked gestures and a translucent veil structure the scene. Morisot exhibited it with the Impressionists in 1874 and participated in every subsequent group exhibition except the one in 1879.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Morisot was respected within the Impressionist circle, and a French state collection acquired her work during her lifetime. Yet critics sometimes treated her deliberately unfinished surfaces as evidence of feminine uncertainty rather than artistic choice. Later scholarship and exhibitions have challenged that framing. The Musée d'Orsay's 2019 retrospective emphasized her technical experimentation and independent career, restoring attention to the painter's decisions as well as the lives she depicted.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1864",
+        "text": "Begins exhibiting professionally at the official Paris Salon.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1874",
+        "text": "Shows The Cradle at the first Impressionist exhibition.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "2019",
+        "text": "Musée d'Orsay presents a major retrospective of her work.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Berthe Morisot (1841–1895): exhibition and artistic practice",
+        "publisher": "Musée d'Orsay",
+        "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/presentation/berthe-morisot-1841-1895"
+      },
+      {
+        "id": 2,
+        "title": "The Cradle: collection entry",
+        "publisher": "Musée d'Orsay",
+        "url": "https://www.musee-orsay.fr/fr/oeuvres/le-berceau-1132"
+      }
+    ]
+  },
+  "bibha": {
+    "name": "Bibha Chowdhuri",
+    "lifespan": "1913–1991",
+    "location": "India · United Kingdom",
+    "summary": "Chowdhuri studied cosmic rays through the tracks particles left behind, helping establish photographic techniques that opened new ways to investigate subatomic matter.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Working with D. M. Bose, Chowdhuri exposed photographic plates at mountain altitudes and analyzed particle tracks to estimate properties such as mass and momentum. Their Nature papers of 1941 and 1942 were early contributions to the use of photographic emulsions in particle physics. Wartime shortages prevented access to improved plates. She later investigated cosmic-ray air showers with Patrick Blackett in Manchester, then continued experimental research at the Tata Institute of Fundamental Research and the Physical Research Laboratory.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Archival research identifies Chowdhuri as TIFR's first woman scientist, appointed in 1949. It also documents restricted career advancement despite her sustained research. C. F. Powell later acknowledged the sound physical basis of the photographic approach that she and Bose had used. Renewed historical attention has made her place in the development of particle-detection techniques more visible, and the star HD 86081 now bears the name Bibha in her honor.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1936",
+        "text": "Earns a master's degree in physics at Calcutta University.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1941",
+        "text": "Publishes cosmic-ray particle measurements with D. M. Bose in Nature.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1949",
+        "text": "Joins TIFR as its first woman scientist in November.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Bibha Chowdhuri — The First Woman Scientist at the TIFR",
+        "publisher": "Indian Physics Association, Physics News",
+        "url": "https://www.tifr.res.in/ipa1970/news/2021/JanJune/05-S_C_Roy_R_Singh_Vol51(1-2).pdf"
+      },
+      {
+        "id": 2,
+        "title": "Women physicists: Bibha Chowdhuri",
+        "publisher": "International Conference on Women in Physics / HBCSE, TIFR",
+        "url": "https://icwip2023.hbcse.tifr.res.in/docs/hall-of-fame.pdf"
+      }
+    ]
+  },
+  "camille": {
+    "name": "Camille Claudel",
+    "lifespan": "1864–1943",
+    "location": "France",
+    "summary": "Claudel developed an expressive sculptural language of movement, intimacy and human vulnerability, pursuing an independent career while working within a deeply unequal artistic world.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Claudel's sculpture combines intricate modeling with dramatic movement. The Waltz turns an embrace into a spiraling composition; The Gossips transforms an everyday encounter into a compact theatrical scene. She also experimented with colored materials and Japanese influences in The Wave. Her years in Auguste Rodin's studio involved collaboration and mutual influence, but she developed her own subjects and techniques. Reading every sculpture as an illustration of their relationship obscures its broader artistic meaning.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Claudel exhibited and attracted critical attention during her career, yet struggled for adequate commissions and financial stability. Her family had her committed to a psychiatric institution in 1913; she remained institutionalized until her death in 1943. Her artistic achievement has since received sustained reassessment. A museum devoted to her opened in Nogent-sur-Seine in 2017, presenting her work alongside the sculpture of her era and giving her independent practice a permanent public setting.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "c. 1884",
+        "text": "Joins Rodin's workshop while continuing her own sculptural research.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1913",
+        "text": "Is institutionalized, ending her professional career as a sculptor.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "2017",
+        "text": "The Camille Claudel Museum opens in Nogent-sur-Seine, France.",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Camille Claudel: her sculpture and career",
+        "publisher": "Musée Rodin",
+        "url": "https://www.musee-rodin.fr/en/musee/collections/galerie-des-themes/camille-claudel"
+      },
+      {
+        "id": 2,
+        "title": "Camille Claudel: artistic collaboration and independent work",
+        "publisher": "Musée Rodin",
+        "url": "https://www.musee-rodin.fr/ressources/rodin-et-artistes/camille-claudel"
+      },
+      {
+        "id": 3,
+        "title": "Opening of the Camille Claudel Museum",
+        "publisher": "French Ministry of Culture",
+        "url": "https://www.culture.gouv.fr/regions/drac-grand-est/actu/an/2017/Musee-de-France-Ouverture-du-premier-musee-consacre-a-Camille-Claudel-Nogent-sur-Seine"
+      }
+    ]
+  },
+  "candace": {
+    "name": "Candace Pert",
+    "lifespan": "1946–2013",
+    "location": "United States",
+    "summary": "Pert helped identify the brain's opiate receptors, developing an experimental method that transformed the study of how drugs bind to nervous tissue.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "As a pharmacology graduate student at Johns Hopkins, Pert developed a binding assay using radioactively labeled naloxone to detect opiate receptors in brain tissue. She and Solomon Snyder published the findings in Science in 1973. The method gave researchers a way to study specific molecular targets rather than infer them only from a drug's effects. At the National Institute of Mental Health, she continued research on receptors and neuropeptides and became chief of the Section on Brain Biochemistry.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "The 1978 Lasker award for opiate receptors and enkephalins went to Snyder, Hans Kosterlitz and John Hughes. Pert was not a recipient, although Snyder explicitly acknowledged her identification of the receptors in his acceptance remarks. Her research helped make receptor-binding methods central to neuropharmacology. NIH also remembers her as one of its early female section chiefs. The discovery gave researchers a practical connection between drug action and specific molecular binding sites in nervous tissue.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1973",
+        "text": "Publishes the opiate-receptor demonstration with Solomon Snyder in Science.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1974",
+        "text": "Completes her doctorate in pharmacology at Johns Hopkins University.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1978",
+        "text": "Snyder acknowledges her receptor discovery in his Lasker acceptance remarks.",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Candace Pert: scientific obituary",
+        "publisher": "American College of Neuropsychopharmacology",
+        "url": "https://acnp.org/wp-content/uploads/2017/10/CandacePertObit-1.pdf"
+      },
+      {
+        "id": 2,
+        "title": "Obituaries 2013: Candace B. Pert",
+        "publisher": "NIH Intramural Research Program",
+        "url": "https://irp.nih.gov/catalyst/22/1/obituaries-2013"
+      },
+      {
+        "id": 3,
+        "title": "Opiate receptors and enkephalins: 1978 award and acceptance remarks",
+        "publisher": "Lasker Foundation",
+        "url": "https://laskerfoundation.org/winners/opiate-receptors-and-enkephalins/"
+      }
+    ]
+  },
+  "cecilia": {
+    "name": "Cecilia Payne-Gaposchkin",
+    "lifespan": "1900–1979",
+    "location": "United Kingdom · United States",
+    "summary": "Payne-Gaposchkin used stellar spectra and atomic physics to reveal the enormous abundance of hydrogen and helium in stars, changing astronomy's understanding of their composition.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Payne arrived at Harvard College Observatory in 1923 and analyzed stellar spectra using recent advances in atomic physics. Her 1925 doctoral thesis connected the appearance of spectral lines to temperature and ionization, showing that hydrogen and helium were far more abundant than expected. Henry Norris Russell urged caution, and she qualified the surprising result. He later confirmed and acknowledged her findings. She remained at Harvard, also becoming a leading researcher on variable stars.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Payne-Gaposchkin earned her doctorate through Radcliffe, but advancement at Harvard was slow and her early work was poorly paid. In 1956 she became the first woman promoted to full professor at Harvard, later heading its astronomy department. The history of the hydrogen result involves both scientific resistance and unequal professional authority; Russell's later confirmation should not obscure the earlier thesis. Her achievement remains fundamental to the physical interpretation of starlight.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1923",
+        "text": "Moves from Britain to begin research at Harvard College Observatory.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1925",
+        "text": "Completes Stellar Atmospheres, her groundbreaking doctoral thesis at Radcliffe.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1956",
+        "text": "Becomes the first woman promoted to full professor at Harvard.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Cecilia Payne-Gaposchkin: education and doctoral thesis",
+        "publisher": "Harvard College Observatory / Wolbach Library",
+        "url": "https://platestacks.cfa.harvard.edu/cecilia-payne-gaposchkin/education-and-doctoral-thesis"
+      },
+      {
+        "id": 2,
+        "title": "Harvard astronomer Cecilia Payne-Gaposchkin memorialized in London",
+        "publisher": "Harvard Faculty of Arts and Sciences",
+        "url": "https://current.fas.harvard.edu/stories/harvard-astronomer-our-heroine-20th-century-memorialized-london"
+      },
+      {
+        "id": 3,
+        "title": "Cecilia Payne-Gaposchkin: archival collections",
+        "publisher": "Wolbach Library, Harvard & Smithsonian",
+        "url": "https://library.cfa.harvard.edu/women-at-hco/cecilia-payne-gaposchkin"
+      }
+    ]
+  },
+  "chien-shiung": {
+    "name": "Chien-Shiung Wu",
+    "lifespan": "1912–1997",
+    "location": "China · United States",
+    "summary": "Wu's precision experiments transformed nuclear physics, including a decisive test showing that weak interactions do not always behave like their mirror images.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "In 1956, Tsung-Dao Lee and Chen-Ning Yang questioned whether weak interactions conserved parity, a form of mirror symmetry. Wu worked with Ernest Ambler, Raymond Hayward, Dale Hoppes and Ralph Hudson at the National Bureau of Standards to test the idea using cobalt-60 nuclei at extremely low temperatures. The unequal emission of electrons provided decisive evidence of parity violation. Published in 1957, the experiment forced physicists to reconsider a symmetry they had widely assumed nature obeyed.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Lee and Yang received the 1957 Nobel Prize in Physics for the theoretical work; Wu and the experimental team were not included. Her later honors included the inaugural Wolf Prize in Physics in 1978. In 1975, she became the first woman president of the American Physical Society and advocated for the scientific community. Remembering the full experimental collaboration makes clear both the scale of the discovery and the uneven distribution of its most famous recognition.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1957",
+        "text": "Publishes the experimental demonstration of parity violation with the NBS team.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1975",
+        "text": "Serves as the American Physical Society's first woman president.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1978",
+        "text": "Receives the inaugural Wolf Prize in Physics for her work.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "A discovery that changed physics: Wu and the fall of parity",
+        "publisher": "National Institute of Standards and Technology",
+        "url": "https://www.nist.gov/blogs/taking-measure/forever-stamp-and-discovery-changed-physics-forever"
+      },
+      {
+        "id": 2,
+        "title": "Global event honors nuclear physicist Chien-Shiung Wu",
+        "publisher": "American Physical Society",
+        "url": "https://www.aps.org/apsnews/2022/11/global-event-chien-shiung-wu"
+      }
+    ]
+  },
+  "clara": {
+    "name": "Clara Schumann",
+    "lifespan": "1819–1896",
+    "location": "Germany · Europe",
+    "summary": "A celebrated pianist, composer, teacher and editor, Schumann sustained a six-decade performing career while creating music whose independent voice later needed rediscovery.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Schumann's public career began in childhood and developed into decades of touring across Europe. Her own compositions include a piano concerto, songs, chamber music and solo piano pieces. She premiered the concerto in Leipzig in 1835 with Felix Mendelssohn conducting, and composed her Piano Trio in 1846. Alongside performing, she taught, managed her career and edited music. Her friendships and professional exchanges with musicians including Johannes Brahms and Joseph Joachim placed her at the center of Romantic musical life.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Schumann was internationally famous as a performer during her lifetime, so her history is not one of total obscurity. Her compositions, however, received much less attention after her death, while accounts of her life often centered on her marriage to Robert Schumann. Biographical research, new editions and recordings from the 1980s onward helped renew interest in her music. Her legacy encompasses creative authorship, influential performance, teaching and editorial work.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1835",
+        "text": "Premieres her Piano Concerto with Mendelssohn conducting in Leipzig.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1846",
+        "text": "Composes the Piano Trio that becomes her published Opus 17.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1891",
+        "text": "Gives her final public performance after decades on European stages.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Clara Wieck-Schumann: biographical introduction",
+        "publisher": "Schumann Network / Schumann-Portal",
+        "url": "https://www.schumann-portal.de/Biographical_introduction.html"
+      },
+      {
+        "id": 2,
+        "title": "Clara Schumann: chronological biography",
+        "publisher": "Schumann Network / Schumann-Portal",
+        "url": "https://www.schumann-portal.de/Chronological_short_vita-Clara.html"
+      }
+    ]
+  },
+  "denise": {
+    "name": "Denise Scott Brown",
+    "lifespan": "Born 1931",
+    "location": "Zambia · South Africa · United States",
+    "summary": "An architect, planner and writer, Scott Brown brought everyday buildings, social life and popular culture into architectural debate and reshaped how cities are studied.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Scott Brown connected architecture with urban planning and the social conditions of daily life. At the Philadelphia practice she shared with Robert Venturi, she led planning, urban design and architectural programming. Their work extended from city districts to university campuses and cultural institutions. With Venturi and Steven Izenour, she coauthored Learning from Las Vegas in 1972, examining commercial landscapes and their symbolism. Her teaching and writing encouraged architects to take ordinary places seriously as subjects of study.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "The 1991 Pritzker Prize named Venturi alone, even as its official account acknowledged Scott Brown's long collaboration and responsibility for planning and urban design. In 2016, the American Institute of Architects awarded its Gold Medal to both partners for their writing and built work. Their extensive professional archive at Penn preserves evidence of design, teaching and collaboration. Scott Brown's career invites a fuller account of authorship in a profession where major projects depend on shared work.",
+        "sourceIds": [
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1960",
+        "text": "Meets Robert Venturi while they are colleagues teaching at Penn.",
+        "sourceIds": [
+          3
+        ]
+      },
+      {
+        "year": "1972",
+        "text": "Coauthors Learning from Las Vegas with Venturi and Steven Izenour.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "2016",
+        "text": "Shares the American Institute of Architects Gold Medal with Venturi.",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Denise Scott Brown: National Academician biography",
+        "publisher": "National Academy of Design",
+        "url": "https://nationalacademy.emuseum.com/people/4186/denise-scott-brown"
+      },
+      {
+        "id": 2,
+        "title": "1991 Pritzker Prize: Robert Venturi and his collaboration with Scott Brown",
+        "publisher": "The Pritzker Architecture Prize",
+        "url": "https://www.pritzkerprize.com/laureates/1991"
+      },
+      {
+        "id": 3,
+        "title": "Denise Scott Brown and Robert Venturi receive the 2016 AIA Gold Medal",
+        "publisher": "University of Pennsylvania, Weitzman School of Design",
+        "url": "https://www.design.upenn.edu/post/denise-scott-brown-and-robert-venturi-receive-2016-aia-gold-medal"
+      }
+    ]
+  },
+  "dorothy": {
+    "name": "Dorothy Hodgkin",
+    "lifespan": "1910–1994",
+    "location": "United Kingdom",
+    "summary": "A crystallographer who made the structures of vital molecules visible, revealing penicillin, vitamin B12 and insulin through decades of patient experimental work.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Hodgkin used X-ray diffraction to work out how atoms were arranged inside complex biological molecules. At Oxford, she and her collaborators established the structure of penicillin in 1945, then vitamin B12 in 1955. The calculations demanded both experimental ingenuity and increasingly powerful computers. Insulin was a much longer challenge: she began studying it in 1934, and her team finally resolved its structure in 1969, after decades of improving the method.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Hodgkin was the sole recipient of the 1964 Nobel Prize in Chemistry. That distinction coexisted with everyday assumptions about women's roles: Somerville records that a newspaper framed the award around her being a housewife. She supported other women scientists and helped establish the college nursery. Her career illustrates both substantial recognition during her lifetime and the work needed to make scientific institutions more accommodating to women and families.",
+        "sourceIds": [
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1945",
+        "text": "Determines penicillin's molecular structure with collaborators through X-ray analysis.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1964",
+        "text": "Receives the Nobel Prize in Chemistry as its sole laureate.",
+        "sourceIds": [
+          3
+        ]
+      },
+      {
+        "year": "1969",
+        "text": "Her team resolves insulin's structure after decades of research.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Dorothy Crowfoot Hodgkin: Women Who Changed Science",
+        "publisher": "Nobel Prize",
+        "url": "https://www.nobelprize.org/womenwhochangedscience/stories/dorothy-hodgkin"
+      },
+      {
+        "id": 2,
+        "title": "Blue plaque honouring Dorothy Hodgkin",
+        "publisher": "Somerville College, University of Oxford",
+        "url": "https://www.some.ox.ac.uk/news/blue-plaque-unveiled-honouring-dorothy-hodgkin-1910-1994/"
+      },
+      {
+        "id": 3,
+        "title": "Dorothy Crowfoot Hodgkin: college biography",
+        "publisher": "Somerville College, University of Oxford",
+        "url": "https://www.some.ox.ac.uk/eminent/dorothy-crowfoot-hodgkin/"
+      }
+    ]
+  },
+  "dr.1": {
+    "name": "Esther Lederberg",
+    "lifespan": "1922–2006",
+    "location": "United States",
+    "summary": "A microbial geneticist whose discovery of lambda phage and work on replica plating supplied essential tools for studying heredity, mutation and gene regulation.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Lederberg discovered lambda phage, a virus that infects E. coli and can remain inside its host rather than immediately destroying it. The virus became a powerful model for understanding gene regulation. With Joshua Lederberg, she developed replica plating: transferring the same pattern of bacterial colonies onto different growth media. This simple, ingenious method let researchers compare colonies directly and demonstrate that mutations could arise before exposure to a selective condition.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Joshua Lederberg received a Nobel Prize in 1958 for bacterial genetics; Esther was not a laureate. Her own scientific contributions and the unequal credit attached to their partnership remain important parts of that history. Stanford's obituary also records her struggle to obtain an appropriate academic position. She later directed its Plasmid Reference Center, sharing meticulously documented research material that enabled scientists around the world to build on her expertise.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1951",
+        "text": "Publishes an early report of lambda phage, a key genetic tool.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1952",
+        "text": "Co-develops replica plating, making bacterial mutations easier to study.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1976",
+        "text": "Begins directing Stanford's Plasmid Reference Center for international researchers.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Esther Lederberg, pioneer in microbial genetics",
+        "publisher": "Stanford Medicine",
+        "url": "https://med.stanford.edu/news/all-news/2006/11/esther-lederberg-pioneer-in-microbial-genetics-dies-at-stanford-at-83.html"
+      },
+      {
+        "id": 2,
+        "title": "Esther Lederberg and the Rise of Microbial Genetics",
+        "publisher": "American Society for Microbiology",
+        "url": "https://asm.org/articles/2023/october/esther-lederberg-microbial-genetics"
+      }
+    ]
+  },
+  "dr.": {
+    "name": "Gerty Cori",
+    "lifespan": "1896–1957",
+    "location": "Czech lands · United States",
+    "summary": "A biochemist who helped explain how the body stores and recycles fuel, earning a Nobel Prize while confronting unequal pay and academic rank.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Cori studied carbohydrate metabolism with her husband and research partner, Carl Cori. Their work traced the exchange of fuel between muscles and the liver, now known as the Cori cycle. They then investigated the enzymes involved in breaking down and rebuilding glycogen, the body's stored carbohydrate. By examining these processes chemically, they helped explain how living cells manage energy and made complex physiological questions accessible to experiments on individual molecules.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "The Nobel Prize in Physiology or Medicine recognized Cori in 1947 for research on glycogen carried out with Carl. Institutional equality came much more slowly. When they moved to Washington University in 1931, he became a department chair while she was appointed a research fellow under restrictions on her salary. She became a full professor only in 1947. Her achievement belongs alongside that documented disparity in professional standing and opportunity.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1929",
+        "text": "Describes the metabolic pathway now known as the Cori cycle.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1931",
+        "text": "Joins Washington University as a research fellow despite extensive experience.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1947",
+        "text": "Receives the Nobel Prize and becomes a full professor.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Gerty Cori: Nobel Prize facts and research",
+        "publisher": "Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/"
+      },
+      {
+        "id": 2,
+        "title": "Gerty T. Cori Papers: biographical history",
+        "publisher": "Becker Medical Library, Washington University",
+        "url": "https://beckerarchives.wustl.edu/FC053"
+      }
+    ]
+  },
+  "dr.2": {
+    "name": "Gladys West",
+    "lifespan": "1930–2026",
+    "location": "United States",
+    "summary": "A mathematician whose careful models of Earth's irregular shape helped establish the precision needed for satellite navigation and the Global Positioning System.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "West joined the U.S. Naval Weapons Laboratory in 1956. Her early work included an astronomical study of Pluto's motion relative to Neptune. From the 1970s, she programmed increasingly accurate models of Earth's shape, accounting for gravitational, tidal and other forces. These calculations helped refine the geoid, a reference model used in geodesy. Her contribution to GPS lay in this demanding mathematical groundwork, which made precise positioning from satellite observations possible.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Raised in rural Virginia during segregation, West earned mathematics degrees at Virginia State University before entering a workplace with few Black women. Much of her contribution remained outside public view for decades. In 2018, the Air Force recognized her with its Space and Missile Pioneers award; Virginia State awarded her an honorary doctorate in 2021. The university commemorated her death in January 2026 and her influence on generations of students.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1956",
+        "text": "Starts work as a mathematician at the Naval Weapons Laboratory.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1970s–1980s",
+        "text": "Refines mathematical Earth models that underpin accurate satellite navigation.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "2018",
+        "text": "Receives the Air Force Space and Missile Pioneers award.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Mathematician inducted into Space and Missiles Pioneers Hall of Fame",
+        "publisher": "U.S. Air Force",
+        "url": "https://www.af.mil/News/Article-Display/Article/1707659/mathematician-inducted-into-space-and-missiles-pioneers-hall-of-fame/"
+      },
+      {
+        "id": 2,
+        "title": "Virginia State remembers pioneering mathematician Gladys West",
+        "publisher": "Virginia State University",
+        "url": "https://www.vsu.edu/news/2026/vsu-mourns-the-passing-of-alumna-and-pioneering-mathematician-dr-gladys-west.php"
+      },
+      {
+        "id": 3,
+        "title": "Gladys West, mathematician whose work paved the way for GPS, dies at 95",
+        "publisher": "VPM / NPR",
+        "url": "https://www.vpm.org/npr-news/2026-01-23/gladys-west-mathematician-whose-work-paved-the-way-for-gps-dies-at-95/"
+      }
+    ]
+  },
+  "dr.3": {
+    "name": "Helen Taussig",
+    "lifespan": "1898–1986",
+    "location": "United States",
+    "summary": "A founder of pediatric cardiology whose clinical insight helped a collaborative surgical team improve survival for children born with serious congenital heart defects.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Taussig studied children whose heart defects limited blood flow to the lungs, leaving their blood short of oxygen. She proposed improving that flow through surgery. Surgeon Alfred Blalock and laboratory specialist Vivien Thomas helped develop the procedure, first performed in 1944. Taussig supplied essential clinical insight, Thomas carried out critical experimental work, and Blalock operated. The collaboration helped establish cardiac surgery and prolonged the lives of many children with these conditions.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Taussig's achievements brought major recognition, including a Lasker Award, the Presidential Medal of Freedom and election as the first woman president of the American Heart Association. Her work extended beyond surgery: she investigated thalidomide's effects in Europe and warned American regulators about birth defects. A fuller account of her legacy also restores Vivien Thomas to the story; the procedure's traditional two-person name failed to convey the scope of the collaboration.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1930",
+        "text": "Becomes head of the Children's Heart Clinic at Johns Hopkins.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1944",
+        "text": "Collaborates with Blalock and Thomas on the pioneering heart operation.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1965",
+        "text": "Becomes the first woman to lead the American Heart Association.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Helen Brooke Taussig: Changing the Face of Medicine",
+        "publisher": "U.S. National Library of Medicine",
+        "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_helen_taussig.html"
+      },
+      {
+        "id": 2,
+        "title": "A Blue Baby Returns to The Johns Hopkins Hospital",
+        "publisher": "Johns Hopkins Medicine",
+        "url": "https://www.hopkinsmedicine.org/news/articles/2019/09/a-blue-baby-returns"
+      }
+    ]
+  },
+  "dr.4": {
+    "name": "Maria Sibylla Merian",
+    "lifespan": "1647–1717",
+    "location": "Germany · Netherlands · Suriname",
+    "summary": "A naturalist and artist who illustrated insects' transformations alongside their host plants, helping shape an ecological view of the natural world.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Merian raised caterpillars and recorded their transformations rather than relying only on preserved specimens. Her illustrations connected each insect's life stages with its host plant, showing relationships in nature. In 1699, she travelled with her daughter Dorothea to the Dutch colony of Suriname to study tropical species. Their research informed her 1705 book, Metamorphosis insectorum Surinamensium, which brought together natural history, fieldwork and art.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Merian earned a reputation among collectors and naturalists during her lifetime. Hans Sloane and Peter the Great acquired her pictures, and Carl Linnaeus later cited her illustrations when describing species. Some observations provoked skepticism, but many were subsequently supported. Her lasting achievement is the integration of insect life cycles and their environments into scientific illustration, a method the Natural History Museum describes as an early form of ecological thinking.",
+        "sourceIds": [
+          1
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1679",
+        "text": "Publishes her first illustrated book on European insect metamorphosis.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1699",
+        "text": "Travels to Suriname with her daughter Dorothea for research.",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "year": "1705",
+        "text": "Publishes Metamorphosis insectorum Surinamensium, uniting field observations and illustration.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Maria Sibylla Merian: Metamorphosis unmasked by art and science",
+        "publisher": "Natural History Museum, London",
+        "url": "https://www.nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html"
+      },
+      {
+        "id": 2,
+        "title": "Metamorphosis insectorum Surinamensium: collection record",
+        "publisher": "Royal Collection Trust",
+        "url": "https://www.rct.uk/collection/stories/natural-history-in-the-royal-library/metamorphosis-insectorum-surinamensium"
+      }
+    ]
+  },
+  "elizabeth": {
+    "name": "Elizabeth Blackburn",
+    "lifespan": "Born 1948",
+    "location": "Australia · United States",
+    "summary": "A molecular biologist who helped reveal how chromosome ends protect genetic information and co-discovered telomerase, opening a major field of research into cellular health.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Blackburn investigated telomeres, the DNA sequences at chromosome ends that help keep genetic material intact. With Jack Szostak, she showed how these sequences protect chromosomes. In 1984, she and graduate student Carol Greider discovered telomerase, the enzyme that replenishes telomeric DNA. The work answered a fundamental question about how chromosome ends are maintained as cells divide and provided a foundation for later studies of cancer, aging and inherited disease.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Blackburn, Greider and Szostak shared the 2009 Nobel Prize in Physiology or Medicine. Her story is one of scientific leadership and recognized collaboration: she also chaired UCSF's Department of Microbiology and Immunology and served as president of the American Society for Cell Biology. As a professor emerita, she has continued collaborative studies of telomere biology and human health. The findings established a research field rather than a simple formula for extending life.",
+        "sourceIds": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1982",
+        "text": "Demonstrates chromosome protection by telomeric DNA with Jack Szostak.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1984",
+        "text": "Co-discovers the telomerase enzyme with graduate student Carol Greider.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "2009",
+        "text": "Shares the Nobel Prize with Greider and Jack Szostak.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Elizabeth H. Blackburn: Nobel Prize facts and research",
+        "publisher": "Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/medicine/2009/blackburn/facts/"
+      },
+      {
+        "id": 2,
+        "title": "The 2009 Nobel Prize: Maintenance of chromosomes",
+        "publisher": "Nobel Assembly at Karolinska Institutet",
+        "url": "https://www.nobelprize.org/prizes/medicine/2009/advanced-information/"
+      },
+      {
+        "id": 3,
+        "title": "Elizabeth Blackburn: research and academic biography",
+        "publisher": "UCSF Helen Diller Family Comprehensive Cancer Center",
+        "url": "https://cancer.ucsf.edu/people/blackburn.elizabeth"
+      }
+    ]
+  },
+  "elizabeth2": {
+    "name": "Elizabeth Blackwell",
+    "lifespan": "1821–1910",
+    "location": "United Kingdom · United States",
+    "summary": "The first woman to receive an American medical degree, she built institutions that offered women medical training and brought care to underserved patients.",
+    "sections": [
+      {
+        "title": "Her work",
+        "text": "Blackwell graduated from Geneva Medical College in 1849, becoming the first woman to earn an M.D. from an American medical school. Clinical training in Paris and London followed, but an infection cost her the sight in one eye and ended her plans for surgery. Back in New York, she opened a dispensary for women and children. With Emily Blackwell and Marie Zakrzewska, she established the New York Infirmary in 1857.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "title": "Recognition & legacy",
+        "text": "Admission to medical school did not end Blackwell's exclusion. She encountered resistance in classrooms, hospitals and private practice, and women physicians struggled to obtain clinical experience. The infirmary addressed those barriers by providing care and professional positions. A medical college for women extended that mission, and Blackwell later supported women's medical education in Britain. Her legacy includes the institutions and colleagues who made a route into medicine possible for other women.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1849",
+        "text": "Earns the first American medical degree awarded to a woman.",
+        "sourceIds": [
+          1
+        ]
+      },
+      {
+        "year": "1857",
+        "text": "Co-founds the New York Infirmary for Women and Children.",
+        "sourceIds": [
+          1,
+          2
+        ]
+      },
+      {
+        "year": "1875",
+        "text": "Becomes a professor at London's medical school for women.",
+        "sourceIds": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "title": "Elizabeth Blackwell: Changing the Face of Medicine",
+        "publisher": "U.S. National Library of Medicine",
+        "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_elizabeth_blackwell.html"
+      },
+      {
+        "id": 2,
+        "title": "Elizabeth Blackwell: biography",
+        "publisher": "National Women's History Museum",
+        "url": "https://www.womenshistory.org/education-resources/biographies/elizabeth-blackwell"
+      }
+    ]
+  }
+}
